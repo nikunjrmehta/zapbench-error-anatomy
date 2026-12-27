@@ -1,0 +1,8 @@
+# Minimal packages for the GPU runs (04_train_eval.py, 10_gpu_timing_probe.py, 11_check_gpu_results.py).
+# Tested configuration of the local CPU runs: jax 0.10.2, flax 0.12.8, optax 0.2.8.
+jax[cuda12]==0.10.2
+flax==0.12.8
+optax==0.2.8
+numpy
+pandas
+scipy

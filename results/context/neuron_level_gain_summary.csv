@@ -1,0 +1,10 @@
+,value
+spearman_gain_context_vs_gain_all,0.4587
+median_gain_context_pct,8.5326
+median_gain_all_pct,1.1392
+frac_neurons_improved_context,0.9511
+frac_neurons_improved_all,0.6654
+median_gain_context_lowest_std_decile_pct,10.8175
+median_gain_all_lowest_std_decile_pct,-1.2165
+median_gain_context_top_lock_decile_pct,30.8901
+median_gain_all_top_lock_decile_pct,7.7053

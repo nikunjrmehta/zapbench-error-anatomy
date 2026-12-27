@@ -1,0 +1,12 @@
+# Tested with Python 3.11 on Windows (CPU) ; for GPU replace jax/jaxlib by the CUDA build, e.g.  pip install -U "jax[cuda12]"
+numpy==2.4.6
+pandas==3.1.0
+scipy==1.17.1
+matplotlib==3.11.2
+python-docx==1.2.0
+jax==0.10.2
+jaxlib==0.10.2
+flax==0.12.8
+optax==0.2.8
+numcodecs==0.16.6   # only needed by 01b_download_covariates.py (blosc-compressed zarr v2 chunks)
+psutil==7.2.2       # optional, memory diagnostics

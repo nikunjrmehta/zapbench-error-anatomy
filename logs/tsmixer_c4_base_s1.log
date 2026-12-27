@@ -1,0 +1,4 @@
+18:19:38 [tsmixer_c4_base_s1] F=71721 train windows=4772 val windows=469 (batches 58) steps/epoch=596
+18:22:18 [tsmixer_c4_base_s1] step 250 train_mae 0.12984 val_mae 0.05737 best 0.05737@250 es_count 0 (0.63s/step, 2.6 min)
+18:24:33 [tsmixer_c4_base_s1] step 500 train_mae 0.05609 val_mae 0.05233 best 0.05233@500 es_count 0 (0.54s/step, 4.9 min)
+18:26:48 [tsmixer_c4_base_s1] step 750 train_mae 0.05148 val_mae 0.04797 best 0.04797@750 es_count 0 (0.54s/step, 7.1 min)

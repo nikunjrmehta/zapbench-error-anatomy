@@ -1,0 +1,325 @@
+seed,step,group,features,ridge_lambda,mean_r2,median_r2,frac_r2_gt_0p02,n_neurons
+0,1,worst 5%,population state,10.00000,0.06564,0.05174,0.65403,3587
+0,1,worst 5%,population state,100.00000,0.03081,0.02492,0.53164,3587
+0,1,worst 5%,population state,1000.00000,0.03431,0.02519,0.54921,3587
+0,1,worst 5%,stimulus,10.00000,-0.05715,-0.04095,0.05994,3587
+0,1,worst 5%,stimulus,100.00000,-0.03865,-0.02709,0.07750,3587
+0,1,worst 5%,stimulus,1000.00000,-0.00509,-0.00575,0.15500,3587
+0,1,worst 5%,both,10.00000,-0.13093,-0.09411,0.14246,3587
+0,1,worst 5%,both,100.00000,-0.06139,-0.04348,0.20463,3587
+0,1,worst 5%,both,1000.00000,0.02375,0.02047,0.50404,3587
+0,1,worst 5%,population state (shuffled windows),10.00000,-0.01618,-0.01618,0.00000,3587
+0,1,worst 5%,population state (shuffled windows),100.00000,-0.01158,-0.01171,0.00000,3587
+0,1,worst 5%,population state (shuffled windows),1000.00000,-0.00470,-0.00489,0.00000,3587
+0,1,"top-SD decile, not worst",population state,10.00000,0.05271,0.03904,0.58716,3815
+0,1,"top-SD decile, not worst",population state,100.00000,0.01470,0.01320,0.44273,3815
+0,1,"top-SD decile, not worst",population state,1000.00000,0.02364,0.01780,0.47497,3815
+0,1,"top-SD decile, not worst",stimulus,10.00000,-0.07348,-0.04251,0.10092,3815
+0,1,"top-SD decile, not worst",stimulus,100.00000,-0.04893,-0.02733,0.13421,3815
+0,1,"top-SD decile, not worst",stimulus,1000.00000,-0.00538,-0.00471,0.21547,3815
+0,1,"top-SD decile, not worst",both,10.00000,-0.21818,-0.14100,0.09646,3815
+0,1,"top-SD decile, not worst",both,100.00000,-0.11127,-0.07237,0.12451,3815
+0,1,"top-SD decile, not worst",both,1000.00000,0.01251,0.01321,0.43644,3815
+0,1,"top-SD decile, not worst",population state (shuffled windows),10.00000,-0.01615,-0.01604,0.00000,3815
+0,1,"top-SD decile, not worst",population state (shuffled windows),100.00000,-0.01149,-0.01146,0.00000,3815
+0,1,"top-SD decile, not worst",population state (shuffled windows),1000.00000,-0.00478,-0.00494,0.00000,3815
+0,1,random,population state,10.00000,0.02096,0.00856,0.39392,3587
+0,1,random,population state,100.00000,0.01438,0.00518,0.33594,3587
+0,1,random,population state,1000.00000,0.02011,0.01056,0.36800,3587
+0,1,random,stimulus,10.00000,-0.04575,-0.03228,0.01784,3587
+0,1,random,stimulus,100.00000,-0.03235,-0.02207,0.02286,3587
+0,1,random,stimulus,1000.00000,-0.01007,-0.00721,0.03736,3587
+0,1,random,both,10.00000,-0.09571,-0.06759,0.05492,3587
+0,1,random,both,100.00000,-0.04297,-0.03152,0.13995,3587
+0,1,random,both,1000.00000,0.00940,0.00300,0.31112,3587
+0,1,random,population state (shuffled windows),10.00000,-0.01584,-0.01593,0.00000,3587
+0,1,random,population state (shuffled windows),100.00000,-0.01135,-0.01158,0.00000,3587
+0,1,random,population state (shuffled windows),1000.00000,-0.00469,-0.00493,0.00000,3587
+0,8,worst 5%,population state,10.00000,-0.05621,-0.05031,0.23780,3587
+0,8,worst 5%,population state,100.00000,-0.06941,-0.06411,0.14664,3587
+0,8,worst 5%,population state,1000.00000,-0.00291,-0.00673,0.28548,3587
+0,8,worst 5%,stimulus,10.00000,-0.10783,-0.08111,0.16588,3587
+0,8,worst 5%,stimulus,100.00000,-0.05298,-0.04120,0.25955,3587
+0,8,worst 5%,stimulus,1000.00000,0.01378,0.00714,0.43741,3587
+0,8,worst 5%,both,10.00000,-0.48667,-0.42983,0.02286,3587
+0,8,worst 5%,both,100.00000,-0.19450,-0.17740,0.09980,3587
+0,8,worst 5%,both,1000.00000,0.02301,0.02426,0.52077,3587
+0,8,worst 5%,population state (shuffled windows),10.00000,-0.01430,-0.01435,0.00000,3587
+0,8,worst 5%,population state (shuffled windows),100.00000,-0.01051,-0.01055,0.00000,3587
+0,8,worst 5%,population state (shuffled windows),1000.00000,-0.00438,-0.00453,0.00000,3587
+0,8,"top-SD decile, not worst",population state,10.00000,-0.08643,-0.07656,0.17379,3815
+0,8,"top-SD decile, not worst",population state,100.00000,-0.09077,-0.08732,0.10695,3815
+0,8,"top-SD decile, not worst",population state,1000.00000,-0.01116,-0.01366,0.24220,3815
+0,8,"top-SD decile, not worst",stimulus,10.00000,-0.15630,-0.09378,0.20786,3815
+0,8,"top-SD decile, not worst",stimulus,100.00000,-0.07272,-0.04222,0.29699,3815
+0,8,"top-SD decile, not worst",stimulus,1000.00000,0.02032,0.01235,0.46501,3815
+0,8,"top-SD decile, not worst",both,10.00000,-0.56401,-0.49668,0.03853,3815
+0,8,"top-SD decile, not worst",both,100.00000,-0.23423,-0.19768,0.12425,3815
+0,8,"top-SD decile, not worst",both,1000.00000,0.02293,0.02162,0.50799,3815
+0,8,"top-SD decile, not worst",population state (shuffled windows),10.00000,-0.01569,-0.01536,0.00000,3815
+0,8,"top-SD decile, not worst",population state (shuffled windows),100.00000,-0.01148,-0.01113,0.00000,3815
+0,8,"top-SD decile, not worst",population state (shuffled windows),1000.00000,-0.00514,-0.00491,0.00000,3815
+0,8,random,population state,10.00000,-0.05430,-0.04411,0.16699,3587
+0,8,random,population state,100.00000,-0.04950,-0.04235,0.16253,3587
+0,8,random,population state,1000.00000,-0.00184,-0.00348,0.26457,3587
+0,8,random,stimulus,10.00000,-0.12856,-0.09143,0.06551,3587
+0,8,random,stimulus,100.00000,-0.06896,-0.05119,0.10900,3587
+0,8,random,stimulus,1000.00000,-0.00593,-0.00740,0.22470,3587
+0,8,random,both,10.00000,-0.35919,-0.28978,0.01728,3587
+0,8,random,both,100.00000,-0.15249,-0.12111,0.08001,3587
+0,8,random,both,1000.00000,0.00162,0.00278,0.36103,3587
+0,8,random,population state (shuffled windows),10.00000,-0.01548,-0.01553,0.00000,3587
+0,8,random,population state (shuffled windows),100.00000,-0.01141,-0.01142,0.00000,3587
+0,8,random,population state (shuffled windows),1000.00000,-0.00499,-0.00511,0.00000,3587
+0,32,worst 5%,population state,10.00000,-0.28225,-0.23037,0.12796,3587
+0,32,worst 5%,population state,100.00000,-0.20217,-0.16023,0.16643,3587
+0,32,worst 5%,population state,1000.00000,-0.02119,-0.01847,0.34012,3587
+0,32,worst 5%,stimulus,10.00000,-0.13696,-0.09865,0.19794,3587
+0,32,worst 5%,stimulus,100.00000,-0.07248,-0.04607,0.30053,3587
+0,32,worst 5%,stimulus,1000.00000,-0.00627,-0.00194,0.40089,3587
+0,32,worst 5%,both,10.00000,-0.63059,-0.48714,0.05994,3587
+0,32,worst 5%,both,100.00000,-0.27356,-0.20673,0.15361,3587
+0,32,worst 5%,both,1000.00000,0.02383,0.02582,0.52077,3587
+0,32,worst 5%,population state (shuffled windows),10.00000,-0.01318,-0.01348,0.00000,3587
+0,32,worst 5%,population state (shuffled windows),100.00000,-0.00904,-0.00931,0.00000,3587
+0,32,worst 5%,population state (shuffled windows),1000.00000,-0.00343,-0.00376,0.00000,3587
+0,32,"top-SD decile, not worst",population state,10.00000,-0.33057,-0.29441,0.10249,3815
+0,32,"top-SD decile, not worst",population state,100.00000,-0.24427,-0.21940,0.12923,3815
+0,32,"top-SD decile, not worst",population state,1000.00000,-0.03369,-0.03345,0.31062,3815
+0,32,"top-SD decile, not worst",stimulus,10.00000,-0.11995,-0.07638,0.29725,3815
+0,32,"top-SD decile, not worst",stimulus,100.00000,-0.04780,-0.02324,0.39712,3815
+0,32,"top-SD decile, not worst",stimulus,1000.00000,0.02116,0.01455,0.47916,3815
+0,32,"top-SD decile, not worst",both,10.00000,-0.56677,-0.43443,0.13630,3815
+0,32,"top-SD decile, not worst",both,100.00000,-0.23458,-0.17859,0.25924,3815
+0,32,"top-SD decile, not worst",both,1000.00000,0.04638,0.05233,0.57877,3815
+0,32,"top-SD decile, not worst",population state (shuffled windows),10.00000,-0.01352,-0.01385,0.00000,3815
+0,32,"top-SD decile, not worst",population state (shuffled windows),100.00000,-0.00945,-0.00972,0.00000,3815
+0,32,"top-SD decile, not worst",population state (shuffled windows),1000.00000,-0.00355,-0.00384,0.00000,3815
+0,32,random,population state,10.00000,-0.21322,-0.16648,0.11625,3587
+0,32,random,population state,100.00000,-0.15626,-0.12196,0.14330,3587
+0,32,random,population state,1000.00000,-0.01716,-0.01640,0.30471,3587
+0,32,random,stimulus,10.00000,-0.11838,-0.07399,0.20965,3587
+0,32,random,stimulus,100.00000,-0.06580,-0.04060,0.27516,3587
+0,32,random,stimulus,1000.00000,-0.00203,0.00024,0.38779,3587
+0,32,random,both,10.00000,-0.41117,-0.30472,0.09060,3587
+0,32,random,both,100.00000,-0.18149,-0.12847,0.18456,3587
+0,32,random,both,1000.00000,0.01715,0.01333,0.47310,3587
+0,32,random,population state (shuffled windows),10.00000,-0.01330,-0.01361,0.00000,3587
+0,32,random,population state (shuffled windows),100.00000,-0.00948,-0.00978,0.00000,3587
+0,32,random,population state (shuffled windows),1000.00000,-0.00365,-0.00404,0.00000,3587
+1,1,worst 5%,population state,10.00000,0.06476,0.05055,0.64985,3587
+1,1,worst 5%,population state,100.00000,0.02914,0.02313,0.52384,3587
+1,1,worst 5%,population state,1000.00000,0.03277,0.02392,0.53666,3587
+1,1,worst 5%,stimulus,10.00000,-0.05617,-0.04015,0.05576,3587
+1,1,worst 5%,stimulus,100.00000,-0.03815,-0.02649,0.07276,3587
+1,1,worst 5%,stimulus,1000.00000,-0.00554,-0.00581,0.14803,3587
+1,1,worst 5%,both,10.00000,-0.13352,-0.09569,0.13800,3587
+1,1,worst 5%,both,100.00000,-0.06354,-0.04560,0.19738,3587
+1,1,worst 5%,both,1000.00000,0.02229,0.01933,0.49456,3587
+1,1,worst 5%,population state (shuffled windows),10.00000,-0.01583,-0.01593,0.00000,3587
+1,1,worst 5%,population state (shuffled windows),100.00000,-0.01107,-0.01116,0.00000,3587
+1,1,worst 5%,population state (shuffled windows),1000.00000,-0.00445,-0.00466,0.00000,3587
+1,1,"top-SD decile, not worst",population state,10.00000,0.05178,0.03742,0.58270,3815
+1,1,"top-SD decile, not worst",population state,100.00000,0.01285,0.01188,0.42412,3815
+1,1,"top-SD decile, not worst",population state,1000.00000,0.02181,0.01614,0.44692,3815
+1,1,"top-SD decile, not worst",stimulus,10.00000,-0.07266,-0.04192,0.09463,3815
+1,1,"top-SD decile, not worst",stimulus,100.00000,-0.04880,-0.02696,0.12451,3815
+1,1,"top-SD decile, not worst",stimulus,1000.00000,-0.00640,-0.00498,0.20498,3815
+1,1,"top-SD decile, not worst",both,10.00000,-0.22129,-0.14397,0.09148,3815
+1,1,"top-SD decile, not worst",both,100.00000,-0.11372,-0.07484,0.11533,3815
+1,1,"top-SD decile, not worst",both,1000.00000,0.01065,0.01179,0.41887,3815
+1,1,"top-SD decile, not worst",population state (shuffled windows),10.00000,-0.01554,-0.01552,0.00000,3815
+1,1,"top-SD decile, not worst",population state (shuffled windows),100.00000,-0.01071,-0.01067,0.00000,3815
+1,1,"top-SD decile, not worst",population state (shuffled windows),1000.00000,-0.00432,-0.00444,0.00000,3815
+1,1,random,population state,10.00000,0.02104,0.00832,0.39392,3587
+1,1,random,population state,100.00000,0.01421,0.00496,0.33203,3587
+1,1,random,population state,1000.00000,0.01980,0.01016,0.36103,3587
+1,1,random,stimulus,10.00000,-0.04556,-0.03218,0.01645,3587
+1,1,random,stimulus,100.00000,-0.03233,-0.02218,0.02119,3587
+1,1,random,stimulus,1000.00000,-0.01034,-0.00730,0.03513,3587
+1,1,random,both,10.00000,-0.09617,-0.06828,0.05241,3587
+1,1,random,both,100.00000,-0.04332,-0.03193,0.13856,3587
+1,1,random,both,1000.00000,0.00902,0.00262,0.30555,3587
+1,1,random,population state (shuffled windows),10.00000,-0.01590,-0.01597,0.00000,3587
+1,1,random,population state (shuffled windows),100.00000,-0.01106,-0.01123,0.00000,3587
+1,1,random,population state (shuffled windows),1000.00000,-0.00455,-0.00475,0.00000,3587
+1,8,worst 5%,population state,10.00000,-0.05625,-0.05035,0.23613,3587
+1,8,worst 5%,population state,100.00000,-0.06942,-0.06422,0.14274,3587
+1,8,worst 5%,population state,1000.00000,-0.00253,-0.00612,0.28548,3587
+1,8,worst 5%,stimulus,10.00000,-0.10876,-0.08239,0.16170,3587
+1,8,worst 5%,stimulus,100.00000,-0.05411,-0.04251,0.25063,3587
+1,8,worst 5%,stimulus,1000.00000,0.01237,0.00590,0.42682,3587
+1,8,worst 5%,both,10.00000,-0.49036,-0.43337,0.02175,3587
+1,8,worst 5%,both,100.00000,-0.19536,-0.17813,0.09841,3587
+1,8,worst 5%,both,1000.00000,0.02309,0.02431,0.51882,3587
+1,8,worst 5%,population state (shuffled windows),10.00000,-0.01528,-0.01549,0.00000,3587
+1,8,worst 5%,population state (shuffled windows),100.00000,-0.01044,-0.01047,0.00000,3587
+1,8,worst 5%,population state (shuffled windows),1000.00000,-0.00405,-0.00406,0.00000,3587
+1,8,"top-SD decile, not worst",population state,10.00000,-0.08663,-0.07649,0.17169,3815
+1,8,"top-SD decile, not worst",population state,100.00000,-0.09088,-0.08722,0.09777,3815
+1,8,"top-SD decile, not worst",population state,1000.00000,-0.01106,-0.01356,0.23879,3815
+1,8,"top-SD decile, not worst",stimulus,10.00000,-0.15755,-0.09433,0.20341,3815
+1,8,"top-SD decile, not worst",stimulus,100.00000,-0.07418,-0.04340,0.29122,3815
+1,8,"top-SD decile, not worst",stimulus,1000.00000,0.01839,0.01074,0.45583,3815
+1,8,"top-SD decile, not worst",both,10.00000,-0.56763,-0.49844,0.03565,3815
+1,8,"top-SD decile, not worst",both,100.00000,-0.23515,-0.19814,0.12163,3815
+1,8,"top-SD decile, not worst",both,1000.00000,0.02256,0.02123,0.50485,3815
+1,8,"top-SD decile, not worst",population state (shuffled windows),10.00000,-0.01566,-0.01563,0.00000,3815
+1,8,"top-SD decile, not worst",population state (shuffled windows),100.00000,-0.01067,-0.01064,0.00000,3815
+1,8,"top-SD decile, not worst",population state (shuffled windows),1000.00000,-0.00436,-0.00441,0.00000,3815
+1,8,random,population state,10.00000,-0.05268,-0.04280,0.17089,3587
+1,8,random,population state,100.00000,-0.04797,-0.04072,0.16365,3587
+1,8,random,population state,1000.00000,-0.00093,-0.00289,0.26791,3587
+1,8,random,stimulus,10.00000,-0.12909,-0.09188,0.06161,3587
+1,8,random,stimulus,100.00000,-0.06962,-0.05179,0.10482,3587
+1,8,random,stimulus,1000.00000,-0.00685,-0.00805,0.21355,3587
+1,8,random,both,10.00000,-0.35977,-0.29179,0.01701,3587
+1,8,random,both,100.00000,-0.15197,-0.12112,0.08029,3587
+1,8,random,both,1000.00000,0.00198,0.00282,0.36019,3587
+1,8,random,population state (shuffled windows),10.00000,-0.01456,-0.01471,0.00000,3587
+1,8,random,population state (shuffled windows),100.00000,-0.01016,-0.01020,0.00000,3587
+1,8,random,population state (shuffled windows),1000.00000,-0.00414,-0.00423,0.00000,3587
+1,32,worst 5%,population state,10.00000,-0.28277,-0.23092,0.12796,3587
+1,32,worst 5%,population state,100.00000,-0.20264,-0.16036,0.16643,3587
+1,32,worst 5%,population state,1000.00000,-0.02150,-0.01867,0.33817,3587
+1,32,worst 5%,stimulus,10.00000,-0.13677,-0.09867,0.19822,3587
+1,32,worst 5%,stimulus,100.00000,-0.07223,-0.04593,0.30109,3587
+1,32,worst 5%,stimulus,1000.00000,-0.00602,-0.00171,0.40229,3587
+1,32,worst 5%,both,10.00000,-0.63066,-0.48741,0.05966,3587
+1,32,worst 5%,both,100.00000,-0.27374,-0.20683,0.15389,3587
+1,32,worst 5%,both,1000.00000,0.02371,0.02577,0.52049,3587
+1,32,worst 5%,population state (shuffled windows),10.00000,-0.01362,-0.01357,0.00000,3587
+1,32,worst 5%,population state (shuffled windows),100.00000,-0.00841,-0.00822,0.00000,3587
+1,32,worst 5%,population state (shuffled windows),1000.00000,-0.00272,-0.00268,0.00000,3587
+1,32,"top-SD decile, not worst",population state,10.00000,-0.33104,-0.29529,0.10275,3815
+1,32,"top-SD decile, not worst",population state,100.00000,-0.24470,-0.21972,0.12896,3815
+1,32,"top-SD decile, not worst",population state,1000.00000,-0.03397,-0.03359,0.30904,3815
+1,32,"top-SD decile, not worst",stimulus,10.00000,-0.11972,-0.07643,0.29803,3815
+1,32,"top-SD decile, not worst",stimulus,100.00000,-0.04755,-0.02281,0.39843,3815
+1,32,"top-SD decile, not worst",stimulus,1000.00000,0.02140,0.01455,0.48021,3815
+1,32,"top-SD decile, not worst",both,10.00000,-0.56675,-0.43549,0.13630,3815
+1,32,"top-SD decile, not worst",both,100.00000,-0.23469,-0.17966,0.25898,3815
+1,32,"top-SD decile, not worst",both,1000.00000,0.04628,0.05227,0.57824,3815
+1,32,"top-SD decile, not worst",population state (shuffled windows),10.00000,-0.01314,-0.01292,0.00000,3815
+1,32,"top-SD decile, not worst",population state (shuffled windows),100.00000,-0.00865,-0.00833,0.00000,3815
+1,32,"top-SD decile, not worst",population state (shuffled windows),1000.00000,-0.00314,-0.00300,0.00000,3815
+1,32,random,population state,10.00000,-0.21358,-0.16645,0.11625,3587
+1,32,random,population state,100.00000,-0.15657,-0.12234,0.14274,3587
+1,32,random,population state,1000.00000,-0.01733,-0.01657,0.30527,3587
+1,32,random,stimulus,10.00000,-0.11817,-0.07387,0.20992,3587
+1,32,random,stimulus,100.00000,-0.06559,-0.04037,0.27544,3587
+1,32,random,stimulus,1000.00000,-0.00186,0.00032,0.38835,3587
+1,32,random,both,10.00000,-0.41100,-0.30413,0.09144,3587
+1,32,random,both,100.00000,-0.18144,-0.12802,0.18400,3587
+1,32,random,both,1000.00000,0.01715,0.01325,0.47365,3587
+1,32,random,population state (shuffled windows),10.00000,-0.01450,-0.01457,0.00000,3587
+1,32,random,population state (shuffled windows),100.00000,-0.00996,-0.00983,0.00000,3587
+1,32,random,population state (shuffled windows),1000.00000,-0.00398,-0.00397,0.00000,3587
+2,1,worst 5%,population state,10.00000,0.06519,0.05102,0.65096,3587
+2,1,worst 5%,population state,100.00000,0.03007,0.02408,0.52858,3587
+2,1,worst 5%,population state,1000.00000,0.03362,0.02457,0.54391,3587
+2,1,worst 5%,stimulus,10.00000,-0.05679,-0.04064,0.05910,3587
+2,1,worst 5%,stimulus,100.00000,-0.03846,-0.02682,0.07639,3587
+2,1,worst 5%,stimulus,1000.00000,-0.00525,-0.00571,0.15277,3587
+2,1,worst 5%,both,10.00000,-0.13202,-0.09465,0.14106,3587
+2,1,worst 5%,both,100.00000,-0.06232,-0.04435,0.19905,3587
+2,1,worst 5%,both,1000.00000,0.02308,0.02015,0.50098,3587
+2,1,worst 5%,population state (shuffled windows),10.00000,-0.01238,-0.01263,0.00000,3587
+2,1,worst 5%,population state (shuffled windows),100.00000,-0.00846,-0.00860,0.00000,3587
+2,1,worst 5%,population state (shuffled windows),1000.00000,-0.00331,-0.00352,0.00000,3587
+2,1,"top-SD decile, not worst",population state,10.00000,0.05230,0.03820,0.58506,3815
+2,1,"top-SD decile, not worst",population state,100.00000,0.01395,0.01276,0.43696,3815
+2,1,"top-SD decile, not worst",population state,1000.00000,0.02289,0.01697,0.46474,3815
+2,1,"top-SD decile, not worst",stimulus,10.00000,-0.07318,-0.04226,0.09856,3815
+2,1,"top-SD decile, not worst",stimulus,100.00000,-0.04888,-0.02717,0.13001,3815
+2,1,"top-SD decile, not worst",stimulus,1000.00000,-0.00575,-0.00483,0.21311,3815
+2,1,"top-SD decile, not worst",both,10.00000,-0.21940,-0.14184,0.09410,3815
+2,1,"top-SD decile, not worst",both,100.00000,-0.11227,-0.07344,0.12084,3815
+2,1,"top-SD decile, not worst",both,1000.00000,0.01174,0.01257,0.42988,3815
+2,1,"top-SD decile, not worst",population state (shuffled windows),10.00000,-0.01287,-0.01295,0.00000,3815
+2,1,"top-SD decile, not worst",population state (shuffled windows),100.00000,-0.00901,-0.00908,0.00000,3815
+2,1,"top-SD decile, not worst",population state (shuffled windows),1000.00000,-0.00362,-0.00376,0.00000,3815
+2,1,random,population state,10.00000,0.02088,0.00834,0.39336,3587
+2,1,random,population state,100.00000,0.01420,0.00511,0.33287,3587
+2,1,random,population state,1000.00000,0.01988,0.01038,0.36465,3587
+2,1,random,stimulus,10.00000,-0.04572,-0.03228,0.01756,3587
+2,1,random,stimulus,100.00000,-0.03237,-0.02217,0.02258,3587
+2,1,random,stimulus,1000.00000,-0.01018,-0.00723,0.03736,3587
+2,1,random,both,10.00000,-0.09603,-0.06816,0.05269,3587
+2,1,random,both,100.00000,-0.04325,-0.03171,0.13883,3587
+2,1,random,both,1000.00000,0.00914,0.00284,0.30638,3587
+2,1,random,population state (shuffled windows),10.00000,-0.01249,-0.01262,0.00000,3587
+2,1,random,population state (shuffled windows),100.00000,-0.00852,-0.00867,0.00000,3587
+2,1,random,population state (shuffled windows),1000.00000,-0.00325,-0.00337,0.00000,3587
+2,8,worst 5%,population state,10.00000,-0.05627,-0.05034,0.23669,3587
+2,8,worst 5%,population state,100.00000,-0.06945,-0.06422,0.14302,3587
+2,8,worst 5%,population state,1000.00000,-0.00276,-0.00652,0.28631,3587
+2,8,worst 5%,stimulus,10.00000,-0.10825,-0.08205,0.16448,3587
+2,8,worst 5%,stimulus,100.00000,-0.05349,-0.04199,0.25592,3587
+2,8,worst 5%,stimulus,1000.00000,0.01313,0.00685,0.43212,3587
+2,8,worst 5%,both,10.00000,-0.48845,-0.43086,0.02202,3587
+2,8,worst 5%,both,100.00000,-0.19493,-0.17766,0.09925,3587
+2,8,worst 5%,both,1000.00000,0.02303,0.02448,0.51965,3587
+2,8,worst 5%,population state (shuffled windows),10.00000,-0.01339,-0.01320,0.00000,3587
+2,8,worst 5%,population state (shuffled windows),100.00000,-0.00873,-0.00869,0.00000,3587
+2,8,worst 5%,population state (shuffled windows),1000.00000,-0.00292,-0.00306,0.00000,3587
+2,8,"top-SD decile, not worst",population state,10.00000,-0.08657,-0.07633,0.17300,3815
+2,8,"top-SD decile, not worst",population state,100.00000,-0.09086,-0.08724,0.10249,3815
+2,8,"top-SD decile, not worst",population state,1000.00000,-0.01114,-0.01350,0.24063,3815
+2,8,"top-SD decile, not worst",stimulus,10.00000,-0.15687,-0.09428,0.20708,3815
+2,8,"top-SD decile, not worst",stimulus,100.00000,-0.07339,-0.04299,0.29358,3815
+2,8,"top-SD decile, not worst",stimulus,1000.00000,0.01942,0.01146,0.46212,3815
+2,8,"top-SD decile, not worst",both,10.00000,-0.56576,-0.49850,0.03670,3815
+2,8,"top-SD decile, not worst",both,100.00000,-0.23469,-0.19789,0.12294,3815
+2,8,"top-SD decile, not worst",both,1000.00000,0.02273,0.02156,0.50642,3815
+2,8,"top-SD decile, not worst",population state (shuffled windows),10.00000,-0.01363,-0.01349,0.00000,3815
+2,8,"top-SD decile, not worst",population state (shuffled windows),100.00000,-0.00935,-0.00928,0.00000,3815
+2,8,"top-SD decile, not worst",population state (shuffled windows),1000.00000,-0.00336,-0.00344,0.00000,3815
+2,8,random,population state,10.00000,-0.05355,-0.04395,0.17034,3587
+2,8,random,population state,100.00000,-0.04878,-0.04178,0.16281,3587
+2,8,random,population state,1000.00000,-0.00142,-0.00325,0.26708,3587
+2,8,random,stimulus,10.00000,-0.12880,-0.09164,0.06356,3587
+2,8,random,stimulus,100.00000,-0.06926,-0.05138,0.10873,3587
+2,8,random,stimulus,1000.00000,-0.00636,-0.00763,0.21940,3587
+2,8,random,both,10.00000,-0.35946,-0.29076,0.01756,3587
+2,8,random,both,100.00000,-0.15225,-0.12100,0.08029,3587
+2,8,random,both,1000.00000,0.00178,0.00278,0.35852,3587
+2,8,random,population state (shuffled windows),10.00000,-0.01282,-0.01292,0.00000,3587
+2,8,random,population state (shuffled windows),100.00000,-0.00842,-0.00869,0.00028,3587
+2,8,random,population state (shuffled windows),1000.00000,-0.00267,-0.00301,0.00056,3587
+2,32,worst 5%,population state,10.00000,-0.28214,-0.23027,0.12824,3587
+2,32,worst 5%,population state,100.00000,-0.20205,-0.16017,0.16643,3587
+2,32,worst 5%,population state,1000.00000,-0.02109,-0.01830,0.34012,3587
+2,32,worst 5%,stimulus,10.00000,-0.13694,-0.09863,0.19766,3587
+2,32,worst 5%,stimulus,100.00000,-0.07249,-0.04609,0.30081,3587
+2,32,worst 5%,stimulus,1000.00000,-0.00630,-0.00201,0.40061,3587
+2,32,worst 5%,both,10.00000,-0.63052,-0.48699,0.06050,3587
+2,32,worst 5%,both,100.00000,-0.27346,-0.20678,0.15361,3587
+2,32,worst 5%,both,1000.00000,0.02389,0.02586,0.52077,3587
+2,32,worst 5%,population state (shuffled windows),10.00000,-0.01571,-0.01599,0.00000,3587
+2,32,worst 5%,population state (shuffled windows),100.00000,-0.01146,-0.01171,0.00000,3587
+2,32,worst 5%,population state (shuffled windows),1000.00000,-0.00492,-0.00528,0.00000,3587
+2,32,"top-SD decile, not worst",population state,10.00000,-0.33047,-0.29423,0.10249,3815
+2,32,"top-SD decile, not worst",population state,100.00000,-0.24416,-0.21920,0.12923,3815
+2,32,"top-SD decile, not worst",population state,1000.00000,-0.03361,-0.03342,0.31088,3815
+2,32,"top-SD decile, not worst",stimulus,10.00000,-0.11993,-0.07665,0.29725,3815
+2,32,"top-SD decile, not worst",stimulus,100.00000,-0.04780,-0.02314,0.39712,3815
+2,32,"top-SD decile, not worst",stimulus,1000.00000,0.02115,0.01452,0.47916,3815
+2,32,"top-SD decile, not worst",both,10.00000,-0.56670,-0.43435,0.13604,3815
+2,32,"top-SD decile, not worst",both,100.00000,-0.23448,-0.17842,0.25924,3815
+2,32,"top-SD decile, not worst",both,1000.00000,0.04644,0.05254,0.57903,3815
+2,32,"top-SD decile, not worst",population state (shuffled windows),10.00000,-0.01482,-0.01483,0.00000,3815
+2,32,"top-SD decile, not worst",population state (shuffled windows),100.00000,-0.01034,-0.01032,0.00000,3815
+2,32,"top-SD decile, not worst",population state (shuffled windows),1000.00000,-0.00402,-0.00409,0.00000,3815
+2,32,random,population state,10.00000,-0.21312,-0.16642,0.11625,3587
+2,32,random,population state,100.00000,-0.15617,-0.12186,0.14357,3587
+2,32,random,population state,1000.00000,-0.01710,-0.01636,0.30527,3587
+2,32,random,stimulus,10.00000,-0.11837,-0.07399,0.20965,3587
+2,32,random,stimulus,100.00000,-0.06580,-0.04065,0.27516,3587
+2,32,random,stimulus,1000.00000,-0.00204,0.00026,0.38807,3587
+2,32,random,both,10.00000,-0.41117,-0.30456,0.09060,3587
+2,32,random,both,100.00000,-0.18146,-0.12845,0.18456,3587
+2,32,random,both,1000.00000,0.01718,0.01337,0.47393,3587
+2,32,random,population state (shuffled windows),10.00000,-0.01470,-0.01489,0.00000,3587
+2,32,random,population state (shuffled windows),100.00000,-0.01061,-0.01083,0.00000,3587
+2,32,random,population state (shuffled windows),1000.00000,-0.00436,-0.00455,0.00000,3587

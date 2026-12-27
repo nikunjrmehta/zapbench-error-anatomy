@@ -1,0 +1,5 @@
+model,beat_mean_baseline_pct,lowest_std_decile_median_ratio,ratio_ci_lo,ratio_ci_hi,dark_ratio_min_parcel,dark_ratio_max_parcel,dark_parcels_above_1,dark_mean_ratio_all_neurons
+Linear C=4,8.0704,1.2534,1.2393,1.2675,0.9531,1.1328,3,1.0034
+TSMixer C=4,11.4047,0.9885,0.9867,0.9903,0.9456,1.1821,7,1.0241
+TSMixer C=4 + ALL,13.3305,1.0038,1.0008,1.0070,0.9449,1.1424,5,0.9963
+TSMixer C=256,23.5629,0.8919,0.8898,0.8936,0.8887,0.9618,0,0.9250

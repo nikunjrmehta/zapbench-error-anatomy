@@ -1,0 +1,4 @@
+a,b,spearman
+Linear,TSMixer,0.78457858
+Linear,TiDE,0.88178485
+TSMixer,TiDE,0.80030219

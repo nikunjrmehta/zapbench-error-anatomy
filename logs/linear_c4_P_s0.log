@@ -1,0 +1,36 @@
+21:14:47 [linear_c4_P_s0] F=71721 train windows=4772 val windows=469 (batches 58) steps/epoch=596
+21:15:42 [linear_c4_P_s0] step 250 train_mae 0.03067 val_mae 0.03061 best 0.03061@250 es_count 0 (0.22s/step, 0.9 min)
+21:16:36 [linear_c4_P_s0] step 500 train_mae 0.02988 val_mae 0.03044 best 0.03044@500 es_count 0 (0.21s/step, 1.8 min)
+21:17:29 [linear_c4_P_s0] step 750 train_mae 0.02979 val_mae 0.03044 best 0.03044@750 es_count 1 (0.21s/step, 2.7 min)
+21:18:21 [linear_c4_P_s0] step 1000 train_mae 0.02965 val_mae 0.03038 best 0.03038@1000 es_count 2 (0.21s/step, 3.6 min)
+21:19:15 [linear_c4_P_s0] step 1250 train_mae 0.02988 val_mae 0.03038 best 0.03038@1250 es_count 3 (0.21s/step, 4.5 min)
+21:20:08 [linear_c4_P_s0] step 1500 train_mae 0.02970 val_mae 0.03040 best 0.03038@1250 es_count 4 (0.21s/step, 5.4 min)
+21:21:02 [linear_c4_P_s0] step 1750 train_mae 0.02976 val_mae 0.03038 best 0.03038@1250 es_count 5 (0.21s/step, 6.2 min)
+21:21:56 [linear_c4_P_s0] step 2000 train_mae 0.02988 val_mae 0.03041 best 0.03038@1250 es_count 6 (0.22s/step, 7.1 min)
+21:22:49 [linear_c4_P_s0] step 2250 train_mae 0.02967 val_mae 0.03037 best 0.03037@2250 es_count 7 (0.21s/step, 8.0 min)
+21:23:43 [linear_c4_P_s0] step 2500 train_mae 0.02979 val_mae 0.03046 best 0.03037@2250 es_count 8 (0.22s/step, 8.9 min)
+21:24:35 [linear_c4_P_s0] step 2750 train_mae 0.02982 val_mae 0.03044 best 0.03037@2250 es_count 9 (0.21s/step, 9.8 min)
+21:25:28 [linear_c4_P_s0] step 3000 train_mae 0.02970 val_mae 0.03047 best 0.03037@2250 es_count 10 (0.21s/step, 10.7 min)
+21:26:21 [linear_c4_P_s0] step 3250 train_mae 0.02959 val_mae 0.03038 best 0.03037@2250 es_count 11 (0.21s/step, 11.6 min)
+21:27:15 [linear_c4_P_s0] step 3500 train_mae 0.02986 val_mae 0.03036 best 0.03036@3500 es_count 12 (0.22s/step, 12.5 min)
+21:28:08 [linear_c4_P_s0] step 3750 train_mae 0.02993 val_mae 0.03037 best 0.03036@3500 es_count 13 (0.21s/step, 13.3 min)
+21:29:00 [linear_c4_P_s0] step 4000 train_mae 0.02967 val_mae 0.03048 best 0.03036@3500 es_count 14 (0.21s/step, 14.2 min)
+21:29:53 [linear_c4_P_s0] step 4250 train_mae 0.02978 val_mae 0.03045 best 0.03036@3500 es_count 15 (0.21s/step, 15.1 min)
+21:30:47 [linear_c4_P_s0] step 4500 train_mae 0.02963 val_mae 0.03040 best 0.03036@3500 es_count 16 (0.22s/step, 16.0 min)
+21:31:41 [linear_c4_P_s0] step 4750 train_mae 0.02983 val_mae 0.03038 best 0.03036@3500 es_count 17 (0.21s/step, 16.9 min)
+21:32:34 [linear_c4_P_s0] step 5000 train_mae 0.02969 val_mae 0.03038 best 0.03036@3500 es_count 18 (0.21s/step, 17.8 min)
+21:33:27 [linear_c4_P_s0] step 5250 train_mae 0.02969 val_mae 0.03037 best 0.03036@3500 es_count 19 (0.21s/step, 18.7 min)
+21:34:20 [linear_c4_P_s0] step 5500 train_mae 0.03006 val_mae 0.03040 best 0.03036@3500 es_count 20 (0.21s/step, 19.6 min)
+21:35:14 [linear_c4_P_s0] step 5750 train_mae 0.02965 val_mae 0.03036 best 0.03036@3500 es_count 21 (0.22s/step, 20.4 min)
+21:35:22 [linear_c4_P_s0] step 5751 train_mae 0.02965 val_mae 0.03037 best 0.03036@3500 es_count 22 (0.03s/step, 20.6 min)
+21:35:24 [linear_c4_P_s0] cond 0 gain: 98 windows, MAE step1 0.02009 step32 0.03715
+21:35:30 [linear_c4_P_s0] cond 1 dots: 323 windows, MAE step1 0.01947 step32 0.02711
+21:35:32 [linear_c4_P_s0] cond 2 flash: 99 windows, MAE step1 0.01947 step32 0.03186
+21:35:40 [linear_c4_P_s0] cond 3 taxis: 368 windows, MAE step1 0.02046 step32 0.03208
+21:35:44 [linear_c4_P_s0] cond 4 turning: 231 windows, MAE step1 0.02045 step32 0.04506
+21:35:47 [linear_c4_P_s0] cond 5 position: 86 windows, MAE step1 0.01800 step32 0.02498
+21:35:51 [linear_c4_P_s0] cond 6 open loop: 165 windows, MAE step1 0.01931 step32 0.02772
+21:35:53 [linear_c4_P_s0] cond 7 rotation: 99 windows, MAE step1 0.02180 step32 0.04264
+21:35:55 [linear_c4_P_s0] cond 8 dark: 88 windows, MAE step1 0.01856 step32 0.02571
+21:35:59 [linear_c4_P_s0] eval 38s; grand-average test MAE (8 train conds, mean over steps) 0.02882
+23:56:21 skip linear_c4_P_s0 (done)

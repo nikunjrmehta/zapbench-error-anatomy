@@ -1,0 +1,81 @@
+stat,decile,stat_median,metric,median,q25,q75
+std,1,0.01224,per-neuron MAE,0.00689,0.00554,0.00848
+std,2,0.01846,per-neuron MAE,0.01131,0.00980,0.01279
+std,3,0.02323,per-neuron MAE,0.01431,0.01227,0.01631
+std,4,0.02782,per-neuron MAE,0.01707,0.01414,0.01982
+std,5,0.03296,per-neuron MAE,0.01974,0.01599,0.02363
+std,6,0.03898,per-neuron MAE,0.02268,0.01783,0.02796
+std,7,0.04694,per-neuron MAE,0.02609,0.01990,0.03273
+std,8,0.05868,per-neuron MAE,0.02946,0.02240,0.03800
+std,9,0.07873,per-neuron MAE,0.03422,0.02614,0.04467
+std,10,0.13053,per-neuron MAE,0.05000,0.03665,0.06888
+std,1,0.01224,MAE / MAE of mean baseline,0.89190,0.83870,0.92285
+std,2,0.01846,MAE / MAE of mean baseline,0.89725,0.83195,0.92737
+std,3,0.02323,MAE / MAE of mean baseline,0.88695,0.82097,0.92342
+std,4,0.02782,MAE / MAE of mean baseline,0.87449,0.80475,0.91801
+std,5,0.03296,MAE / MAE of mean baseline,0.85983,0.77926,0.91460
+std,6,0.03898,MAE / MAE of mean baseline,0.84472,0.74854,0.91109
+std,7,0.04694,MAE / MAE of mean baseline,0.82237,0.71564,0.90239
+std,8,0.05868,MAE / MAE of mean baseline,0.78474,0.66046,0.87462
+std,9,0.07873,MAE / MAE of mean baseline,0.72470,0.59498,0.83335
+std,10,0.13053,MAE / MAE of mean baseline,0.66667,0.54399,0.79650
+tau,1,0.59146,per-neuron MAE,0.02801,0.02104,0.03677
+tau,2,1.01759,per-neuron MAE,0.01889,0.01350,0.02654
+tau,3,1.47034,per-neuron MAE,0.01587,0.01083,0.02355
+tau,4,2.00758,per-neuron MAE,0.01497,0.01012,0.02225
+tau,5,2.70007,per-neuron MAE,0.01505,0.01033,0.02289
+tau,6,3.67224,per-neuron MAE,0.01617,0.01117,0.02479
+tau,7,5.15479,per-neuron MAE,0.01778,0.01225,0.02769
+tau,8,7.59241,per-neuron MAE,0.02016,0.01397,0.03134
+tau,9,12.13124,per-neuron MAE,0.02325,0.01595,0.03572
+tau,10,25.28603,per-neuron MAE,0.02845,0.01975,0.04154
+tau,1,0.59146,MAE / MAE of mean baseline,0.92789,0.91428,0.93774
+tau,2,1.01759,MAE / MAE of mean baseline,0.91014,0.88549,0.92807
+tau,3,1.47034,MAE / MAE of mean baseline,0.89173,0.85276,0.92120
+tau,4,2.00758,MAE / MAE of mean baseline,0.87182,0.82320,0.91212
+tau,5,2.70007,MAE / MAE of mean baseline,0.84738,0.78432,0.89685
+tau,6,3.67224,MAE / MAE of mean baseline,0.81568,0.74293,0.87405
+tau,7,5.15479,MAE / MAE of mean baseline,0.78105,0.69768,0.84653
+tau,8,7.59241,MAE / MAE of mean baseline,0.74828,0.64561,0.82549
+tau,9,12.13124,MAE / MAE of mean baseline,0.69126,0.58496,0.79449
+tau,10,25.28603,MAE / MAE of mean baseline,0.59769,0.49960,0.73024
+stim_locking,1,0.00411,per-neuron MAE,0.02098,0.01272,0.03241
+stim_locking,2,0.00933,per-neuron MAE,0.01815,0.01208,0.02766
+stim_locking,3,0.01634,per-neuron MAE,0.01887,0.01266,0.02887
+stim_locking,4,0.02583,per-neuron MAE,0.01864,0.01286,0.02832
+stim_locking,5,0.04021,per-neuron MAE,0.01803,0.01212,0.02803
+stim_locking,6,0.06347,per-neuron MAE,0.01772,0.01207,0.02812
+stim_locking,7,0.09772,per-neuron MAE,0.01802,0.01224,0.02843
+stim_locking,8,0.14699,per-neuron MAE,0.01960,0.01315,0.03022
+stim_locking,9,0.21374,per-neuron MAE,0.02166,0.01501,0.03256
+stim_locking,10,0.30926,per-neuron MAE,0.02356,0.01702,0.03324
+stim_locking,1,0.00411,MAE / MAE of mean baseline,0.93222,0.91740,0.94345
+stim_locking,2,0.00933,MAE / MAE of mean baseline,0.91996,0.89189,0.93809
+stim_locking,3,0.01634,MAE / MAE of mean baseline,0.90212,0.85793,0.92766
+stim_locking,4,0.02583,MAE / MAE of mean baseline,0.88750,0.84319,0.91748
+stim_locking,5,0.04021,MAE / MAE of mean baseline,0.87070,0.82496,0.90373
+stim_locking,6,0.06347,MAE / MAE of mean baseline,0.84417,0.79538,0.88247
+stim_locking,7,0.09772,MAE / MAE of mean baseline,0.80177,0.74327,0.84803
+stim_locking,8,0.14699,MAE / MAE of mean baseline,0.74020,0.67289,0.79730
+stim_locking,9,0.21374,MAE / MAE of mean baseline,0.66162,0.58600,0.73031
+stim_locking,10,0.30926,MAE / MAE of mean baseline,0.57692,0.50559,0.65105
+roughness,1,0.19837,per-neuron MAE,0.02875,0.01966,0.04231
+roughness,2,0.29244,per-neuron MAE,0.02387,0.01640,0.03638
+roughness,3,0.37379,per-neuron MAE,0.02032,0.01427,0.03158
+roughness,4,0.45390,per-neuron MAE,0.01791,0.01235,0.02772
+roughness,5,0.53480,per-neuron MAE,0.01614,0.01117,0.02446
+roughness,6,0.61388,per-neuron MAE,0.01502,0.01041,0.02249
+roughness,7,0.69624,per-neuron MAE,0.01469,0.00992,0.02188
+roughness,8,0.78545,per-neuron MAE,0.01580,0.01073,0.02329
+roughness,9,0.88962,per-neuron MAE,0.01878,0.01338,0.02633
+roughness,10,1.02925,per-neuron MAE,0.02803,0.02110,0.03675
+roughness,1,0.19837,MAE / MAE of mean baseline,0.60800,0.50345,0.74389
+roughness,2,0.29244,MAE / MAE of mean baseline,0.69623,0.58485,0.79742
+roughness,3,0.37379,MAE / MAE of mean baseline,0.74740,0.64189,0.82542
+roughness,4,0.45390,MAE / MAE of mean baseline,0.77916,0.69057,0.84681
+roughness,5,0.53480,MAE / MAE of mean baseline,0.81443,0.73951,0.87169
+roughness,6,0.61388,MAE / MAE of mean baseline,0.84669,0.78439,0.89771
+roughness,7,0.69624,MAE / MAE of mean baseline,0.87222,0.82428,0.91219
+roughness,8,0.78545,MAE / MAE of mean baseline,0.89253,0.85393,0.92232
+roughness,9,0.88962,MAE / MAE of mean baseline,0.90974,0.88475,0.92779
+roughness,10,1.02925,MAE / MAE of mean baseline,0.92788,0.91442,0.93775

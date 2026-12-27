@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+data/
+results/runs/
+results/checkpoints/
+results/smoke*/
+*.npz
+!results/failure/population_pcs_K10.npz
+.ipynb_checkpoints/

@@ -1,0 +1,39 @@
+22:57:09 [linear_c4_P_s2] F=71721 train windows=4772 val windows=469 (batches 58) steps/epoch=596
+22:58:07 [linear_c4_P_s2] step 250 train_mae 0.03071 val_mae 0.03053 best 0.03053@250 es_count 0 (0.23s/step, 1.0 min)
+22:59:12 [linear_c4_P_s2] step 500 train_mae 0.02995 val_mae 0.03046 best 0.03046@500 es_count 1 (0.26s/step, 2.0 min)
+23:00:06 [linear_c4_P_s2] step 750 train_mae 0.02998 val_mae 0.03038 best 0.03038@750 es_count 0 (0.22s/step, 2.9 min)
+23:01:29 [linear_c4_P_s2] step 1000 train_mae 0.02957 val_mae 0.03038 best 0.03038@1000 es_count 1 (0.33s/step, 4.3 min)
+23:02:30 [linear_c4_P_s2] step 1250 train_mae 0.02978 val_mae 0.03037 best 0.03037@1250 es_count 2 (0.25s/step, 5.4 min)
+23:03:31 [linear_c4_P_s2] step 1500 train_mae 0.02953 val_mae 0.03041 best 0.03037@1250 es_count 3 (0.24s/step, 6.4 min)
+23:04:29 [linear_c4_P_s2] step 1750 train_mae 0.02990 val_mae 0.03035 best 0.03035@1750 es_count 4 (0.23s/step, 7.3 min)
+23:05:26 [linear_c4_P_s2] step 2000 train_mae 0.02997 val_mae 0.03037 best 0.03035@1750 es_count 5 (0.23s/step, 8.3 min)
+23:06:21 [linear_c4_P_s2] step 2250 train_mae 0.02972 val_mae 0.03035 best 0.03035@2250 es_count 6 (0.22s/step, 9.2 min)
+23:07:21 [linear_c4_P_s2] step 2500 train_mae 0.02965 val_mae 0.03040 best 0.03035@2250 es_count 7 (0.24s/step, 10.2 min)
+23:08:21 [linear_c4_P_s2] step 2750 train_mae 0.02976 val_mae 0.03035 best 0.03035@2250 es_count 8 (0.24s/step, 11.2 min)
+23:09:18 [linear_c4_P_s2] step 3000 train_mae 0.02971 val_mae 0.03035 best 0.03035@3000 es_count 9 (0.23s/step, 12.1 min)
+23:10:13 [linear_c4_P_s2] step 3250 train_mae 0.02945 val_mae 0.03042 best 0.03035@3000 es_count 10 (0.22s/step, 13.1 min)
+23:11:13 [linear_c4_P_s2] step 3500 train_mae 0.02996 val_mae 0.03043 best 0.03035@3000 es_count 11 (0.24s/step, 14.1 min)
+23:12:12 [linear_c4_P_s2] step 3750 train_mae 0.02992 val_mae 0.03037 best 0.03035@3000 es_count 12 (0.23s/step, 15.0 min)
+23:13:09 [linear_c4_P_s2] step 4000 train_mae 0.02978 val_mae 0.03036 best 0.03035@3000 es_count 13 (0.23s/step, 16.0 min)
+23:14:14 [linear_c4_P_s2] step 4250 train_mae 0.02963 val_mae 0.03040 best 0.03035@3000 es_count 14 (0.26s/step, 17.1 min)
+23:15:08 [linear_c4_P_s2] step 4500 train_mae 0.02990 val_mae 0.03034 best 0.03034@4500 es_count 15 (0.22s/step, 18.0 min)
+23:16:04 [linear_c4_P_s2] step 4750 train_mae 0.02964 val_mae 0.03039 best 0.03034@4500 es_count 16 (0.22s/step, 18.9 min)
+23:17:06 [linear_c4_P_s2] step 5000 train_mae 0.02962 val_mae 0.03034 best 0.03034@4500 es_count 17 (0.25s/step, 19.9 min)
+23:18:08 [linear_c4_P_s2] step 5250 train_mae 0.02974 val_mae 0.03034 best 0.03034@4500 es_count 18 (0.25s/step, 21.0 min)
+23:19:09 [linear_c4_P_s2] step 5500 train_mae 0.02984 val_mae 0.03040 best 0.03034@4500 es_count 19 (0.25s/step, 22.0 min)
+23:20:04 [linear_c4_P_s2] step 5750 train_mae 0.02989 val_mae 0.03035 best 0.03034@4500 es_count 20 (0.22s/step, 22.9 min)
+23:21:11 [linear_c4_P_s2] step 6000 train_mae 0.02960 val_mae 0.03043 best 0.03034@4500 es_count 21 (0.27s/step, 24.0 min)
+23:21:20 [linear_c4_P_s2] step 6001 train_mae 0.02960 val_mae 0.03044 best 0.03034@4500 es_count 22 (0.03s/step, 24.2 min)
+23:21:25 [linear_c4_P_s2] cond 0 gain: 98 windows, MAE step1 0.02007 step32 0.03716
+23:21:38 [linear_c4_P_s2] cond 1 dots: 323 windows, MAE step1 0.01945 step32 0.02717
+23:21:40 [linear_c4_P_s2] cond 2 flash: 99 windows, MAE step1 0.01944 step32 0.03204
+23:21:52 [linear_c4_P_s2] cond 3 taxis: 368 windows, MAE step1 0.02042 step32 0.03210
+23:21:58 [linear_c4_P_s2] cond 4 turning: 231 windows, MAE step1 0.02042 step32 0.04510
+23:22:00 [linear_c4_P_s2] cond 5 position: 86 windows, MAE step1 0.01794 step32 0.02510
+23:22:03 [linear_c4_P_s2] cond 6 open loop: 165 windows, MAE step1 0.01931 step32 0.02765
+23:22:06 [linear_c4_P_s2] cond 7 rotation: 99 windows, MAE step1 0.02181 step32 0.04259
+23:22:08 [linear_c4_P_s2] cond 8 dark: 88 windows, MAE step1 0.01851 step32 0.02608
+23:22:12 [linear_c4_P_s2] eval 52s; grand-average test MAE (8 train conds, mean over steps) 0.02891
+11:24:41 skip linear_c4_P_s2 (done)
+21:30:57 skip linear_c4_P_s2 (done)
+15:26:28 skip linear_c4_P_s2 (done)

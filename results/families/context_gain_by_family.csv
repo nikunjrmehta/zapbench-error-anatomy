@@ -1,0 +1,67 @@
+family,scope,pct_change,sd_over_seeds,n_pairs
+Linear,grand average,-12.71829224,0.07335949,3
+Linear,step 1,-1.19765794,0.29439101,3
+Linear,step 32,-17.83082962,0.42762604,3
+Linear,stim-locking decile 1,-4.57443810,0.06411529,3
+Linear,stim-locking decile 2,-3.28984666,0.01969109,3
+Linear,stim-locking decile 3,-2.50396729,0.03487831,3
+Linear,stim-locking decile 4,-3.80313587,0.05352852,3
+Linear,stim-locking decile 5,-6.96641779,0.06629360,3
+Linear,stim-locking decile 6,-10.01391792,0.06935994,3
+Linear,stim-locking decile 7,-13.72119141,0.08379580,3
+Linear,stim-locking decile 8,-18.07899666,0.09856875,3
+Linear,stim-locking decile 9,-23.40442467,0.12538265,3
+Linear,stim-locking decile 10,-27.09083557,0.16243455,3
+Linear,condition gain,-18.28768349,0.05915365,3
+Linear,condition dots,-2.65486836,0.07697175,3
+Linear,condition flash,-15.45043659,0.10539255,3
+Linear,condition taxis,-6.08999014,0.13198969,3
+Linear,condition turning,-16.74317169,0.20371264,3
+Linear,condition position,-2.82769203,0.11190464,3
+Linear,condition open loop,-3.22289276,0.02279499,3
+Linear,condition rotation,-27.08250237,0.09267007,3
+Linear,condition dark,-2.92428136,0.24903522,3
+TSMixer,grand average,-13.72287750,0.23900242,3
+TSMixer,step 1,-3.05032134,0.36402431,3
+TSMixer,step 32,-17.02144051,0.26201436,3
+TSMixer,stim-locking decile 1,-3.81597066,0.36106589,3
+TSMixer,stim-locking decile 2,-3.85523033,0.42708084,3
+TSMixer,stim-locking decile 3,-3.69039798,0.34272873,3
+TSMixer,stim-locking decile 4,-4.35687685,0.38038093,3
+TSMixer,stim-locking decile 5,-6.40536356,0.35666841,3
+TSMixer,stim-locking decile 6,-9.10979939,0.32537711,3
+TSMixer,stim-locking decile 7,-13.20993710,0.28405094,3
+TSMixer,stim-locking decile 8,-18.68540764,0.15984279,3
+TSMixer,stim-locking decile 9,-25.40361977,0.14353468,3
+TSMixer,stim-locking decile 10,-32.27528000,0.16151986,3
+TSMixer,condition gain,-17.03663445,0.27080172,3
+TSMixer,condition dots,-2.54931855,0.30841285,3
+TSMixer,condition flash,-15.99470139,0.45212096,3
+TSMixer,condition taxis,-3.98593140,0.21601956,3
+TSMixer,condition turning,-20.24727440,0.70153528,3
+TSMixer,condition position,-3.64625645,0.26486513,3
+TSMixer,condition open loop,-3.82070947,0.68257451,3
+TSMixer,condition rotation,-26.11125183,0.61606812,3
+TSMixer,condition dark,-9.67828465,0.14658916,3
+TiDE,grand average,-13.01925182,,1
+TiDE,step 1,-1.80369616,,1
+TiDE,step 32,-17.71774864,,1
+TiDE,stim-locking decile 1,-6.26996136,,1
+TiDE,stim-locking decile 2,-5.97174168,,1
+TiDE,stim-locking decile 3,-5.35743809,,1
+TiDE,stim-locking decile 4,-6.31317520,,1
+TiDE,stim-locking decile 5,-8.29377174,,1
+TiDE,stim-locking decile 6,-10.41228199,,1
+TiDE,stim-locking decile 7,-13.06814003,,1
+TiDE,stim-locking decile 8,-16.79899597,,1
+TiDE,stim-locking decile 9,-21.58225822,,1
+TiDE,stim-locking decile 10,-27.06865120,,1
+TiDE,condition gain,-16.44811058,,1
+TiDE,condition dots,-4.70975637,,1
+TiDE,condition flash,-17.08965874,,1
+TiDE,condition taxis,-14.12427998,,1
+TiDE,condition turning,-19.18262863,,1
+TiDE,condition position,-2.95783877,,1
+TiDE,condition open loop,-6.74408054,,1
+TiDE,condition rotation,-22.35015106,,1
+TiDE,condition dark,-5.42766476,,1

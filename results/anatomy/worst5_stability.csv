@@ -1,0 +1,17 @@
+kind,a,b,jaccard
+seed vs seed,"TSMixer, C=256 s0",s1,0.9623
+seed vs seed,"TSMixer, C=256 s0",s2,0.9666
+seed vs seed,"TSMixer, C=256 s1",s2,0.9585
+model vs model,"TSMixer, C=256","Linear, C=4",0.6220
+model vs model,"TSMixer, C=256","Linear, C=256",0.8653
+model vs model,"TSMixer, C=256","TSMixer, C=4",0.6121
+overall vs single condition,"TSMixer, C=256",gain,0.4659
+overall vs single condition,"TSMixer, C=256",dots,0.5746
+overall vs single condition,"TSMixer, C=256",flash,0.4983
+overall vs single condition,"TSMixer, C=256",taxis,0.5008
+overall vs single condition,"TSMixer, C=256",turning,0.5352
+overall vs single condition,"TSMixer, C=256",position,0.5461
+overall vs single condition,"TSMixer, C=256",open loop,0.5613
+overall vs single condition,"TSMixer, C=256",rotation,0.4683
+overall vs single condition,"TSMixer, C=256",dark,0.5228
+absolute vs relative error,worst 5% by MAE,worst 5% by MAE / baseline MAE,0.0243

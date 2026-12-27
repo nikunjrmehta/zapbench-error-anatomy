@@ -1,0 +1,39 @@
+12:24:27 [linear_c4_SxA_s1] F=71721 train windows=4772 val windows=469 (batches 58) steps/epoch=596
+12:25:16 [linear_c4_SxA_s1] step 250 train_mae 0.03012 val_mae 0.02931 best 0.02931@250 es_count 0 (0.19s/step, 0.8 min)
+12:25:56 [linear_c4_SxA_s1] step 500 train_mae 0.02860 val_mae 0.02910 best 0.02910@500 es_count 0 (0.16s/step, 1.5 min)
+12:26:49 [linear_c4_SxA_s1] step 750 train_mae 0.02875 val_mae 0.02909 best 0.02909@750 es_count 1 (0.21s/step, 2.3 min)
+12:27:36 [linear_c4_SxA_s1] step 1000 train_mae 0.02848 val_mae 0.02899 best 0.02899@1000 es_count 0 (0.19s/step, 3.1 min)
+12:28:23 [linear_c4_SxA_s1] step 1250 train_mae 0.02865 val_mae 0.02899 best 0.02899@1250 es_count 1 (0.19s/step, 3.9 min)
+12:29:15 [linear_c4_SxA_s1] step 1500 train_mae 0.02851 val_mae 0.02895 best 0.02895@1500 es_count 2 (0.21s/step, 4.8 min)
+12:29:58 [linear_c4_SxA_s1] step 1750 train_mae 0.02860 val_mae 0.02901 best 0.02895@1500 es_count 3 (0.17s/step, 5.5 min)
+12:30:41 [linear_c4_SxA_s1] step 2000 train_mae 0.02841 val_mae 0.02901 best 0.02895@1500 es_count 4 (0.17s/step, 6.2 min)
+12:31:20 [linear_c4_SxA_s1] step 2250 train_mae 0.02871 val_mae 0.02902 best 0.02895@1500 es_count 5 (0.16s/step, 6.8 min)
+12:31:59 [linear_c4_SxA_s1] step 2500 train_mae 0.02856 val_mae 0.02897 best 0.02895@1500 es_count 6 (0.16s/step, 7.5 min)
+12:32:39 [linear_c4_SxA_s1] step 2750 train_mae 0.02834 val_mae 0.02895 best 0.02895@2750 es_count 7 (0.16s/step, 8.2 min)
+12:33:18 [linear_c4_SxA_s1] step 3000 train_mae 0.02857 val_mae 0.02901 best 0.02895@2750 es_count 8 (0.16s/step, 8.8 min)
+12:33:58 [linear_c4_SxA_s1] step 3250 train_mae 0.02856 val_mae 0.02900 best 0.02895@2750 es_count 9 (0.16s/step, 9.5 min)
+12:34:37 [linear_c4_SxA_s1] step 3500 train_mae 0.02854 val_mae 0.02893 best 0.02893@3500 es_count 10 (0.16s/step, 10.1 min)
+12:35:17 [linear_c4_SxA_s1] step 3750 train_mae 0.02855 val_mae 0.02904 best 0.02893@3500 es_count 11 (0.16s/step, 10.8 min)
+12:42:22 [linear_c4_SxA_s1] step 4000 train_mae 0.02866 val_mae 0.02895 best 0.02893@3500 es_count 12 (1.70s/step, 17.9 min)
+12:43:11 [linear_c4_SxA_s1] step 4250 train_mae 0.02837 val_mae 0.02901 best 0.02893@3500 es_count 13 (0.20s/step, 18.7 min)
+12:43:52 [linear_c4_SxA_s1] step 4500 train_mae 0.02849 val_mae 0.02892 best 0.02892@4500 es_count 14 (0.16s/step, 19.4 min)
+12:44:33 [linear_c4_SxA_s1] step 4750 train_mae 0.02872 val_mae 0.02899 best 0.02892@4500 es_count 15 (0.16s/step, 20.1 min)
+12:45:16 [linear_c4_SxA_s1] step 5000 train_mae 0.02848 val_mae 0.02898 best 0.02892@4500 es_count 16 (0.17s/step, 20.8 min)
+12:46:00 [linear_c4_SxA_s1] step 5250 train_mae 0.02863 val_mae 0.02894 best 0.02892@4500 es_count 17 (0.18s/step, 21.5 min)
+12:46:44 [linear_c4_SxA_s1] step 5500 train_mae 0.02844 val_mae 0.02895 best 0.02892@4500 es_count 18 (0.18s/step, 22.3 min)
+12:47:33 [linear_c4_SxA_s1] step 5750 train_mae 0.02860 val_mae 0.02902 best 0.02892@4500 es_count 19 (0.20s/step, 23.1 min)
+12:48:24 [linear_c4_SxA_s1] step 6000 train_mae 0.02847 val_mae 0.02894 best 0.02892@4500 es_count 20 (0.20s/step, 23.9 min)
+12:49:09 [linear_c4_SxA_s1] step 6250 train_mae 0.02863 val_mae 0.02898 best 0.02892@4500 es_count 21 (0.18s/step, 24.7 min)
+12:49:16 [linear_c4_SxA_s1] step 6251 train_mae 0.02863 val_mae 0.02899 best 0.02892@4500 es_count 22 (0.03s/step, 24.8 min)
+12:49:21 [linear_c4_SxA_s1] cond 0 gain: 98 windows, MAE step1 0.01994 step32 0.03341
+12:49:31 [linear_c4_SxA_s1] cond 1 dots: 323 windows, MAE step1 0.01944 step32 0.02643
+12:49:34 [linear_c4_SxA_s1] cond 2 flash: 99 windows, MAE step1 0.01948 step32 0.03017
+12:49:45 [linear_c4_SxA_s1] cond 3 taxis: 368 windows, MAE step1 0.02042 step32 0.03267
+12:49:52 [linear_c4_SxA_s1] cond 4 turning: 231 windows, MAE step1 0.02062 step32 0.04168
+12:49:54 [linear_c4_SxA_s1] cond 5 position: 86 windows, MAE step1 0.01799 step32 0.02394
+12:49:59 [linear_c4_SxA_s1] cond 6 open loop: 165 windows, MAE step1 0.01928 step32 0.02673
+12:50:02 [linear_c4_SxA_s1] cond 7 rotation: 99 windows, MAE step1 0.02174 step32 0.03899
+12:50:04 [linear_c4_SxA_s1] cond 8 dark: 88 windows, MAE step1 0.01849 step32 0.02585
+12:50:12 [linear_c4_SxA_s1] eval 55s; grand-average test MAE (8 train conds, mean over steps) 0.02776
+21:30:57 skip linear_c4_SxA_s1 (done)
+15:26:28 skip linear_c4_SxA_s1 (done)

@@ -1,0 +1,25 @@
+file,required,present,shape,finite,steps,best_step,minutes,grand_avg_mae
+tsmixer_c256_base_s0.npz,True,True,"(9, 32, 71721)",True,12001.0,10000.0,72.2,0.02425
+tsmixer_c256_base_s1.npz,True,True,"(9, 32, 71721)",True,12751.0,10000.0,32.4,0.02425
+tsmixer_c256_base_s2.npz,True,True,"(9, 32, 71721)",True,9001.0,6500.0,50.4,0.02426
+tsmixer_c4_base_s0.npz,True,True,"(9, 32, 71721)",True,17251.0,14500.0,174.3,0.02819
+tsmixer_c4_base_s1.npz,True,True,"(9, 32, 71721)",True,16001.0,12250.0,14.4,0.02803
+tsmixer_c4_base_s2.npz,True,True,"(9, 32, 71721)",True,21001.0,17500.0,18.4,0.02812
+tsmixer_c4_ALL_s0.npz,True,True,"(9, 32, 71721)",True,15251.0,15251.0,14.2,0.02757
+tsmixer_c4_ALL_s1.npz,True,True,"(9, 32, 71721)",True,18251.0,13000.0,15.9,0.02739
+tsmixer_c4_ALL_s2.npz,True,True,"(9, 32, 71721)",True,17001.0,12000.0,15.0,0.02755
+tsmixer_c4_base_regions_s0.npz,True,True,"(9, 32, 71721)",True,14251.0,14251.0,14.6,0.0281
+tsmixer_c4_base_regions_s1.npz,True,True,"(9, 32, 71721)",True,14501.0,13000.0,12.4,0.02812
+tsmixer_c4_base_regions_s2.npz,True,True,"(9, 32, 71721)",True,14001.0,14001.0,12.8,0.02798
+tsmixer_c256_ALL_s0.npz,True,True,"(9, 32, 71721)",True,14751.0,9500.0,88.7,0.0244
+tsmixer_c256_ALL_s1.npz,True,True,"(9, 32, 71721)",True,9501.0,7250.0,56.8,0.02445
+tsmixer_c256_ALL_s2.npz,True,True,"(9, 32, 71721)",True,8751.0,8751.0,52.3,0.02441
+linear_c256_base_s0.npz,True,True,"(9, 32, 71721)",True,8751.0,3500.0,48.9,0.02546
+linear_c256_base_s1.npz,True,True,"(9, 32, 71721)",True,8751.0,3500.0,47.9,0.02543
+linear_c256_base_s2.npz,True,True,"(9, 32, 71721)",True,6501.0,6000.0,35.7,0.02549
+tide_c4_base_s0.npz,True,False,,,,,,
+tide_c4_base_s1.npz,True,False,,,,,,
+tide_c4_base_s2.npz,True,False,,,,,,
+tide_c256_base_s0.npz,True,False,,,,,,
+tide_c256_base_s1.npz,True,False,,,,,,
+tide_c256_base_s2.npz,True,False,,,,,,

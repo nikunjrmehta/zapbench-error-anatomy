@@ -1,0 +1,3 @@
+context,max_abs_diff_official_vs_fast,max_abs_diff_chunked_forward,max_abs_diff_chunked_gradient,output_scale,ablation_invariance_diff,params_official,params_fast,enc_kernel_std_official,enc_kernel_std_fast_init
+4,1.43051e-06,0,8.9407e-08,1.03101,0,668130,577762,0.0271967,0.0261649
+256,5.96046e-07,0,5.21541e-08,0.945127,0,2805090,650338,0.0101515,0.010189

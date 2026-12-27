@@ -1,0 +1,4 @@
+group,n,median_step1_mae,median_noise_proxy,median_ratio_step1_over_proxy,median_ratio_step32_over_step1
+worst 5%,3587,0.04581,0.03864,1.17159,2.54737
+"top-SD decile, not worst",3815,0.02371,0.01950,1.15482,2.64847
+random,3587,0.01563,0.01516,0.97646,1.52069

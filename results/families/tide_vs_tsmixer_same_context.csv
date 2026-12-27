@@ -1,0 +1,41 @@
+context,scope,pct_tide_vs_tsmixer
+4,grand average,-0.80474615
+4,condition gain,-1.82971954
+4,condition dots,1.92210674
+4,condition flash,0.34136772
+4,condition taxis,157.81613159
+4,condition turning,-1.15099549
+4,condition position,-0.45489073
+4,condition open loop,2.10092068
+4,condition rotation,-1.31050348
+4,condition dark,-5.55593967
+4,stim-locking decile 1,3.20112705
+4,stim-locking decile 2,2.96108723
+4,stim-locking decile 3,2.83806324
+4,stim-locking decile 4,2.80495882
+4,stim-locking decile 5,2.12733746
+4,stim-locking decile 6,0.98518133
+4,stim-locking decile 7,-0.85646510
+4,stim-locking decile 8,-2.95124650
+4,stim-locking decile 9,-5.45820618
+4,stim-locking decile 10,-7.51368427
+256,grand average,0.37311316
+256,condition gain,-0.82480907
+256,condition dots,0.28805733
+256,condition flash,0.81315041
+256,condition taxis,59.25683975
+256,condition turning,0.64547062
+256,condition position,-0.02951026
+256,condition open loop,-0.67816973
+256,condition rotation,3.18484306
+256,condition dark,-0.81037283
+256,stim-locking decile 1,0.82055330
+256,stim-locking decile 2,0.90869665
+256,stim-locking decile 3,1.18381977
+256,stim-locking decile 4,0.87175369
+256,stim-locking decile 5,0.35207272
+256,stim-locking decile 6,-0.03155470
+256,stim-locking decile 7,-0.19888878
+256,stim-locking decile 8,-0.20628572
+256,stim-locking decile 9,-0.04605055
+256,stim-locking decile 10,0.10647774

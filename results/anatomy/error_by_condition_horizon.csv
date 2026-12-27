@@ -1,0 +1,316 @@
+model,condition,step,mae_mean,mae_sd_seeds,n_seeds
+"Mean baseline, C=4",gain,1,0.021029,0.000000,1
+"Mean baseline, C=4",gain,4,0.025466,0.000000,1
+"Mean baseline, C=4",gain,8,0.030399,0.000000,1
+"Mean baseline, C=4",gain,16,0.038006,0.000000,1
+"Mean baseline, C=4",gain,32,0.046721,0.000000,1
+"Mean baseline, C=256",gain,1,0.021029,0.000000,1
+"Mean baseline, C=256",gain,4,0.025466,0.000000,1
+"Mean baseline, C=256",gain,8,0.030399,0.000000,1
+"Mean baseline, C=256",gain,16,0.032411,0.000000,1
+"Mean baseline, C=256",gain,32,0.033249,0.000000,1
+Stimulus baseline,gain,1,0.035011,0.000000,1
+Stimulus baseline,gain,4,0.035083,0.000000,1
+Stimulus baseline,gain,8,0.035123,0.000000,1
+Stimulus baseline,gain,16,0.034820,0.000000,1
+Stimulus baseline,gain,32,0.033942,0.000000,1
+"Linear, C=4",gain,1,0.020101,0.000002,3
+"Linear, C=4",gain,4,0.024596,0.000066,3
+"Linear, C=4",gain,8,0.028738,0.000075,3
+"Linear, C=4",gain,16,0.034263,0.000018,3
+"Linear, C=4",gain,32,0.038348,0.000010,3
+"Linear, C=256",gain,1,0.019827,0.000098,3
+"Linear, C=256",gain,4,0.023228,0.000175,3
+"Linear, C=256",gain,8,0.025529,0.000141,3
+"Linear, C=256",gain,16,0.027520,0.000020,3
+"Linear, C=256",gain,32,0.029157,0.000170,3
+"TSMixer, C=4",gain,1,0.020048,0.000105,3
+"TSMixer, C=4",gain,4,0.024297,0.000162,3
+"TSMixer, C=4",gain,8,0.028033,0.000103,3
+"TSMixer, C=4",gain,16,0.032643,0.000084,3
+"TSMixer, C=4",gain,32,0.034862,0.000018,3
+"TSMixer, C=256",gain,1,0.019361,0.000124,3
+"TSMixer, C=256",gain,4,0.022438,0.000083,3
+"TSMixer, C=256",gain,8,0.024572,0.000061,3
+"TSMixer, C=256",gain,16,0.026334,0.000058,3
+"TSMixer, C=256",gain,32,0.028163,0.000156,3
+"Mean baseline, C=4",dots,1,0.020021,0.000000,1
+"Mean baseline, C=4",dots,4,0.023256,0.000000,1
+"Mean baseline, C=4",dots,8,0.025021,0.000000,1
+"Mean baseline, C=4",dots,16,0.026574,0.000000,1
+"Mean baseline, C=4",dots,32,0.028302,0.000000,1
+"Mean baseline, C=256",dots,1,0.020021,0.000000,1
+"Mean baseline, C=256",dots,4,0.023256,0.000000,1
+"Mean baseline, C=256",dots,8,0.025021,0.000000,1
+"Mean baseline, C=256",dots,16,0.025527,0.000000,1
+"Mean baseline, C=256",dots,32,0.026222,0.000000,1
+Stimulus baseline,dots,1,0.032775,0.000000,1
+Stimulus baseline,dots,4,0.032811,0.000000,1
+Stimulus baseline,dots,8,0.032871,0.000000,1
+Stimulus baseline,dots,16,0.032929,0.000000,1
+Stimulus baseline,dots,32,0.032992,0.000000,1
+"Linear, C=4",dots,1,0.019484,0.000010,3
+"Linear, C=4",dots,4,0.022437,0.000036,3
+"Linear, C=4",dots,8,0.024087,0.000008,3
+"Linear, C=4",dots,16,0.025560,0.000019,3
+"Linear, C=4",dots,32,0.027590,0.000025,3
+"Linear, C=256",dots,1,0.019370,0.000042,3
+"Linear, C=256",dots,4,0.022118,0.000024,3
+"Linear, C=256",dots,8,0.023519,0.000059,3
+"Linear, C=256",dots,16,0.024862,0.000040,3
+"Linear, C=256",dots,32,0.026455,0.000202,3
+"TSMixer, C=4",dots,1,0.019374,0.000090,3
+"TSMixer, C=4",dots,4,0.022060,0.000140,3
+"TSMixer, C=4",dots,8,0.023432,0.000084,3
+"TSMixer, C=4",dots,16,0.024573,0.000078,3
+"TSMixer, C=4",dots,32,0.026047,0.000104,3
+"TSMixer, C=256",dots,1,0.018944,0.000051,3
+"TSMixer, C=256",dots,4,0.021414,0.000017,3
+"TSMixer, C=256",dots,8,0.022825,0.000072,3
+"TSMixer, C=256",dots,16,0.024070,0.000031,3
+"TSMixer, C=256",dots,32,0.025294,0.000030,3
+"Mean baseline, C=4",flash,1,0.019913,0.000000,1
+"Mean baseline, C=4",flash,4,0.023727,0.000000,1
+"Mean baseline, C=4",flash,8,0.027661,0.000000,1
+"Mean baseline, C=4",flash,16,0.033748,0.000000,1
+"Mean baseline, C=4",flash,32,0.038287,0.000000,1
+"Mean baseline, C=256",flash,1,0.019913,0.000000,1
+"Mean baseline, C=256",flash,4,0.023727,0.000000,1
+"Mean baseline, C=256",flash,8,0.027661,0.000000,1
+"Mean baseline, C=256",flash,16,0.028747,0.000000,1
+"Mean baseline, C=256",flash,32,0.029342,0.000000,1
+Stimulus baseline,flash,1,0.028156,0.000000,1
+Stimulus baseline,flash,4,0.028124,0.000000,1
+Stimulus baseline,flash,8,0.028168,0.000000,1
+Stimulus baseline,flash,16,0.028194,0.000000,1
+Stimulus baseline,flash,32,0.028271,0.000000,1
+"Linear, C=4",flash,1,0.019475,0.000014,3
+"Linear, C=4",flash,4,0.022659,0.000075,3
+"Linear, C=4",flash,8,0.025942,0.000074,3
+"Linear, C=4",flash,16,0.030254,0.000038,3
+"Linear, C=4",flash,32,0.032772,0.000100,3
+"Linear, C=256",flash,1,0.019238,0.000049,3
+"Linear, C=256",flash,4,0.021707,0.000046,3
+"Linear, C=256",flash,8,0.023559,0.000145,3
+"Linear, C=256",flash,16,0.025264,0.000044,3
+"Linear, C=256",flash,32,0.025931,0.000312,3
+"TSMixer, C=4",flash,1,0.019411,0.000059,3
+"TSMixer, C=4",flash,4,0.022427,0.000094,3
+"TSMixer, C=4",flash,8,0.025404,0.000087,3
+"TSMixer, C=4",flash,16,0.029078,0.000198,3
+"TSMixer, C=4",flash,32,0.030979,0.000315,3
+"TSMixer, C=256",flash,1,0.018819,0.000112,3
+"TSMixer, C=256",flash,4,0.021071,0.000014,3
+"TSMixer, C=256",flash,8,0.022752,0.000157,3
+"TSMixer, C=256",flash,16,0.024051,0.000082,3
+"TSMixer, C=256",flash,32,0.024668,0.000146,3
+"Mean baseline, C=4",taxis,1,0.021309,0.000000,1
+"Mean baseline, C=4",taxis,4,0.025664,0.000000,1
+"Mean baseline, C=4",taxis,8,0.029881,0.000000,1
+"Mean baseline, C=4",taxis,16,0.034615,0.000000,1
+"Mean baseline, C=4",taxis,32,0.037035,0.000000,1
+"Mean baseline, C=256",taxis,1,0.021309,0.000000,1
+"Mean baseline, C=256",taxis,4,0.025664,0.000000,1
+"Mean baseline, C=256",taxis,8,0.029881,0.000000,1
+"Mean baseline, C=256",taxis,16,0.031017,0.000000,1
+"Mean baseline, C=256",taxis,32,0.031624,0.000000,1
+Stimulus baseline,taxis,1,0.026293,0.000000,1
+Stimulus baseline,taxis,4,0.026382,0.000000,1
+Stimulus baseline,taxis,8,0.026523,0.000000,1
+Stimulus baseline,taxis,16,0.026801,0.000000,1
+Stimulus baseline,taxis,32,0.027386,0.000000,1
+"Linear, C=4",taxis,1,0.020470,0.000017,3
+"Linear, C=4",taxis,4,0.024302,0.000068,3
+"Linear, C=4",taxis,8,0.027867,0.000056,3
+"Linear, C=4",taxis,16,0.031257,0.000019,3
+"Linear, C=4",taxis,32,0.032596,0.000040,3
+"Linear, C=256",taxis,1,0.020465,0.000033,3
+"Linear, C=256",taxis,4,0.023935,0.000024,3
+"Linear, C=256",taxis,8,0.026764,0.000103,3
+"Linear, C=256",taxis,16,0.029144,0.000045,3
+"Linear, C=256",taxis,32,0.029894,0.000209,3
+"TSMixer, C=4",taxis,1,0.020353,0.000072,3
+"TSMixer, C=4",taxis,4,0.023912,0.000102,3
+"TSMixer, C=4",taxis,8,0.027063,0.000054,3
+"TSMixer, C=4",taxis,16,0.029711,0.000113,3
+"TSMixer, C=4",taxis,32,0.030338,0.000019,3
+"TSMixer, C=256",taxis,1,0.019933,0.000054,3
+"TSMixer, C=256",taxis,4,0.023328,0.000098,3
+"TSMixer, C=256",taxis,8,0.026102,0.000036,3
+"TSMixer, C=256",taxis,16,0.028346,0.000085,3
+"TSMixer, C=256",taxis,32,0.029163,0.000075,3
+"Mean baseline, C=4",turning,1,0.021372,0.000000,1
+"Mean baseline, C=4",turning,4,0.026955,0.000000,1
+"Mean baseline, C=4",turning,8,0.033414,0.000000,1
+"Mean baseline, C=4",turning,16,0.043011,0.000000,1
+"Mean baseline, C=4",turning,32,0.055491,0.000000,1
+"Mean baseline, C=256",turning,1,0.021372,0.000000,1
+"Mean baseline, C=256",turning,4,0.026955,0.000000,1
+"Mean baseline, C=256",turning,8,0.033414,0.000000,1
+"Mean baseline, C=256",turning,16,0.042549,0.000000,1
+"Mean baseline, C=256",turning,32,0.044248,0.000000,1
+Stimulus baseline,turning,1,0.032010,0.000000,1
+Stimulus baseline,turning,4,0.032036,0.000000,1
+Stimulus baseline,turning,8,0.032078,0.000000,1
+Stimulus baseline,turning,16,0.032238,0.000000,1
+Stimulus baseline,turning,32,0.032684,0.000000,1
+"Linear, C=4",turning,1,0.020439,0.000011,3
+"Linear, C=4",turning,4,0.025657,0.000071,3
+"Linear, C=4",turning,8,0.031131,0.000075,3
+"Linear, C=4",turning,16,0.038350,0.000026,3
+"Linear, C=4",turning,32,0.045873,0.000044,3
+"Linear, C=256",turning,1,0.020311,0.000044,3
+"Linear, C=256",turning,4,0.024860,0.000123,3
+"Linear, C=256",turning,8,0.028458,0.000298,3
+"Linear, C=256",turning,16,0.032151,0.000056,3
+"Linear, C=256",turning,32,0.034413,0.000225,3
+"TSMixer, C=4",turning,1,0.020482,0.000009,3
+"TSMixer, C=4",turning,4,0.025492,0.000101,3
+"TSMixer, C=4",turning,8,0.030665,0.000145,3
+"TSMixer, C=4",turning,16,0.037123,0.000089,3
+"TSMixer, C=4",turning,32,0.042447,0.000189,3
+"TSMixer, C=256",turning,1,0.020047,0.000068,3
+"TSMixer, C=256",turning,4,0.023733,0.000137,3
+"TSMixer, C=256",turning,8,0.026562,0.000159,3
+"TSMixer, C=256",turning,16,0.029188,0.000411,3
+"TSMixer, C=256",turning,32,0.031262,0.000518,3
+"Mean baseline, C=4",position,1,0.018888,0.000000,1
+"Mean baseline, C=4",position,4,0.022042,0.000000,1
+"Mean baseline, C=4",position,8,0.023710,0.000000,1
+"Mean baseline, C=4",position,16,0.025341,0.000000,1
+"Mean baseline, C=4",position,32,0.027225,0.000000,1
+"Mean baseline, C=256",position,1,0.018888,0.000000,1
+"Mean baseline, C=256",position,4,0.022042,0.000000,1
+"Mean baseline, C=256",position,8,0.023710,0.000000,1
+"Mean baseline, C=256",position,16,0.023933,0.000000,1
+"Mean baseline, C=256",position,32,0.024557,0.000000,1
+Stimulus baseline,position,1,0.030957,0.000000,1
+Stimulus baseline,position,4,0.030716,0.000000,1
+Stimulus baseline,position,8,0.030668,0.000000,1
+Stimulus baseline,position,16,0.030446,0.000000,1
+Stimulus baseline,position,32,0.030021,0.000000,1
+"Linear, C=4",position,1,0.017996,0.000020,3
+"Linear, C=4",position,4,0.021268,0.000091,3
+"Linear, C=4",position,8,0.022651,0.000083,3
+"Linear, C=4",position,16,0.023748,0.000049,3
+"Linear, C=4",position,32,0.025421,0.000085,3
+"Linear, C=256",position,1,0.017840,0.000029,3
+"Linear, C=256",position,4,0.020892,0.000026,3
+"Linear, C=256",position,8,0.022141,0.000043,3
+"Linear, C=256",position,16,0.023170,0.000039,3
+"Linear, C=256",position,32,0.024426,0.000180,3
+"TSMixer, C=4",position,1,0.017951,0.000089,3
+"TSMixer, C=4",position,4,0.021002,0.000064,3
+"TSMixer, C=4",position,8,0.022295,0.000073,3
+"TSMixer, C=4",position,16,0.023431,0.000222,3
+"TSMixer, C=4",position,32,0.024616,0.000092,3
+"TSMixer, C=256",position,1,0.017633,0.000040,3
+"TSMixer, C=256",position,4,0.020185,0.000022,3
+"TSMixer, C=256",position,8,0.021520,0.000034,3
+"TSMixer, C=256",position,16,0.022729,0.000048,3
+"TSMixer, C=256",position,32,0.023815,0.000063,3
+"Mean baseline, C=4",open loop,1,0.019677,0.000000,1
+"Mean baseline, C=4",open loop,4,0.022738,0.000000,1
+"Mean baseline, C=4",open loop,8,0.024496,0.000000,1
+"Mean baseline, C=4",open loop,16,0.025432,0.000000,1
+"Mean baseline, C=4",open loop,32,0.027652,0.000000,1
+"Mean baseline, C=256",open loop,1,0.019677,0.000000,1
+"Mean baseline, C=256",open loop,4,0.022738,0.000000,1
+"Mean baseline, C=256",open loop,8,0.024496,0.000000,1
+"Mean baseline, C=256",open loop,16,0.024162,0.000000,1
+"Mean baseline, C=256",open loop,32,0.024773,0.000000,1
+Stimulus baseline,open loop,1,0.026322,0.000000,1
+Stimulus baseline,open loop,4,0.026326,0.000000,1
+Stimulus baseline,open loop,8,0.026333,0.000000,1
+Stimulus baseline,open loop,16,0.026348,0.000000,1
+Stimulus baseline,open loop,32,0.026428,0.000000,1
+"Linear, C=4",open loop,1,0.019328,0.000007,3
+"Linear, C=4",open loop,4,0.022150,0.000019,3
+"Linear, C=4",open loop,8,0.023696,0.000016,3
+"Linear, C=4",open loop,16,0.025058,0.000021,3
+"Linear, C=4",open loop,32,0.027680,0.000011,3
+"Linear, C=256",open loop,1,0.019221,0.000068,3
+"Linear, C=256",open loop,4,0.021824,0.000143,3
+"Linear, C=256",open loop,8,0.023172,0.000105,3
+"Linear, C=256",open loop,16,0.024308,0.000011,3
+"Linear, C=256",open loop,32,0.026161,0.000096,3
+"TSMixer, C=4",open loop,1,0.019159,0.000089,3
+"TSMixer, C=4",open loop,4,0.021735,0.000149,3
+"TSMixer, C=4",open loop,8,0.022964,0.000129,3
+"TSMixer, C=4",open loop,16,0.024015,0.000125,3
+"TSMixer, C=4",open loop,32,0.025946,0.000086,3
+"TSMixer, C=256",open loop,1,0.018774,0.000013,3
+"TSMixer, C=256",open loop,4,0.020994,0.000044,3
+"TSMixer, C=256",open loop,8,0.022218,0.000048,3
+"TSMixer, C=256",open loop,16,0.023241,0.000057,3
+"TSMixer, C=256",open loop,32,0.024667,0.000190,3
+"Mean baseline, C=4",rotation,1,0.022344,0.000000,1
+"Mean baseline, C=4",rotation,4,0.027763,0.000000,1
+"Mean baseline, C=4",rotation,8,0.034569,0.000000,1
+"Mean baseline, C=4",rotation,16,0.045275,0.000000,1
+"Mean baseline, C=4",rotation,32,0.053524,0.000000,1
+"Mean baseline, C=256",rotation,1,0.022344,0.000000,1
+"Mean baseline, C=256",rotation,4,0.027763,0.000000,1
+"Mean baseline, C=256",rotation,8,0.034569,0.000000,1
+"Mean baseline, C=256",rotation,16,0.036284,0.000000,1
+"Mean baseline, C=256",rotation,32,0.036610,0.000000,1
+Stimulus baseline,rotation,1,0.029850,0.000000,1
+Stimulus baseline,rotation,4,0.029974,0.000000,1
+Stimulus baseline,rotation,8,0.030085,0.000000,1
+Stimulus baseline,rotation,16,0.030146,0.000000,1
+Stimulus baseline,rotation,32,0.029775,0.000000,1
+"Linear, C=4",rotation,1,0.021806,0.000005,3
+"Linear, C=4",rotation,4,0.026613,0.000040,3
+"Linear, C=4",rotation,8,0.032323,0.000042,3
+"Linear, C=4",rotation,16,0.040090,0.000024,3
+"Linear, C=4",rotation,32,0.043802,0.000006,3
+"Linear, C=256",rotation,1,0.021166,0.000153,3
+"Linear, C=256",rotation,4,0.024333,0.000220,3
+"Linear, C=256",rotation,8,0.026869,0.000180,3
+"Linear, C=256",rotation,16,0.028604,0.000070,3
+"Linear, C=256",rotation,32,0.028547,0.000212,3
+"TSMixer, C=4",rotation,1,0.021789,0.000096,3
+"TSMixer, C=4",rotation,4,0.026378,0.000140,3
+"TSMixer, C=4",rotation,8,0.031622,0.000129,3
+"TSMixer, C=4",rotation,16,0.038014,0.000175,3
+"TSMixer, C=4",rotation,32,0.039603,0.000262,3
+"TSMixer, C=256",rotation,1,0.020607,0.000132,3
+"TSMixer, C=256",rotation,4,0.023109,0.000052,3
+"TSMixer, C=256",rotation,8,0.025272,0.000109,3
+"TSMixer, C=256",rotation,16,0.027188,0.000205,3
+"TSMixer, C=256",rotation,32,0.027483,0.000182,3
+"Mean baseline, C=4",dark,1,0.018543,0.000000,1
+"Mean baseline, C=4",dark,4,0.020389,0.000000,1
+"Mean baseline, C=4",dark,8,0.021957,0.000000,1
+"Mean baseline, C=4",dark,16,0.024073,0.000000,1
+"Mean baseline, C=4",dark,32,0.025543,0.000000,1
+"Mean baseline, C=256",dark,1,0.018543,0.000000,1
+"Mean baseline, C=256",dark,4,0.020389,0.000000,1
+"Mean baseline, C=256",dark,8,0.021957,0.000000,1
+"Mean baseline, C=256",dark,16,0.023077,0.000000,1
+"Mean baseline, C=256",dark,32,0.024060,0.000000,1
+Stimulus baseline,dark,1,0.026334,0.000000,1
+Stimulus baseline,dark,4,0.026328,0.000000,1
+Stimulus baseline,dark,8,0.026427,0.000000,1
+Stimulus baseline,dark,16,0.026739,0.000000,1
+Stimulus baseline,dark,32,0.027567,0.000000,1
+"Linear, C=4",dark,1,0.018547,0.000016,3
+"Linear, C=4",dark,4,0.020111,0.000115,3
+"Linear, C=4",dark,8,0.021610,0.000141,3
+"Linear, C=4",dark,16,0.023773,0.000091,3
+"Linear, C=4",dark,32,0.026427,0.000142,3
+"Linear, C=256",dark,1,0.018320,0.000027,3
+"Linear, C=256",dark,4,0.019940,0.000132,3
+"Linear, C=256",dark,8,0.021207,0.000252,3
+"Linear, C=256",dark,16,0.023154,0.000047,3
+"Linear, C=256",dark,32,0.025053,0.000327,3
+"TSMixer, C=4",dark,1,0.018484,0.000069,3
+"TSMixer, C=4",dark,4,0.020136,0.000077,3
+"TSMixer, C=4",dark,8,0.021796,0.000112,3
+"TSMixer, C=4",dark,16,0.024281,0.000369,3
+"TSMixer, C=4",dark,32,0.027009,0.000124,3
+"TSMixer, C=256",dark,1,0.017733,0.000060,3
+"TSMixer, C=256",dark,4,0.019298,0.000026,3
+"TSMixer, C=256",dark,8,0.020469,0.000100,3
+"TSMixer, C=256",dark,16,0.022011,0.000058,3
+"TSMixer, C=256",dark,32,0.023345,0.000032,3

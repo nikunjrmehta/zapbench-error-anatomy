@@ -1,0 +1,76 @@
+axis,level,pct_mean,pct_sd,n_seeds,n_neurons
+horizon,1,0.3938,0.2142,3,
+horizon,2,0.3741,0.0333,3,
+horizon,3,0.5766,0.5402,3,
+horizon,4,0.4010,0.2959,3,
+horizon,5,0.4746,0.6733,3,
+horizon,6,0.3923,0.1924,3,
+horizon,7,0.4231,0.1479,3,
+horizon,8,0.3962,0.1007,3,
+horizon,9,0.3119,0.2699,3,
+horizon,10,0.3845,0.2049,3,
+horizon,11,0.4686,0.4073,3,
+horizon,12,0.7110,0.1906,3,
+horizon,13,0.5372,0.3993,3,
+horizon,14,0.5831,0.0897,3,
+horizon,15,0.7758,0.4143,3,
+horizon,16,0.7277,0.5255,3,
+horizon,17,0.8119,0.4635,3,
+horizon,18,0.6899,0.2525,3,
+horizon,19,0.8054,0.0732,3,
+horizon,20,0.8497,0.1914,3,
+horizon,21,0.8902,0.1280,3,
+horizon,22,0.6059,0.1456,3,
+horizon,23,0.8891,0.0475,3,
+horizon,24,0.8461,0.3384,3,
+horizon,25,0.7756,0.4610,3,
+horizon,26,0.7132,0.2557,3,
+horizon,27,0.8758,0.3661,3,
+horizon,28,0.8276,0.1962,3,
+horizon,29,0.8713,0.1881,3,
+horizon,30,0.9906,0.0631,3,
+horizon,31,1.0437,0.1973,3,
+horizon,32,0.9465,0.1599,3,
+condition,gain,0.0123,0.5195,3,
+condition,dots,0.8124,0.2099,3,
+condition,flash,1.3512,0.4267,3,
+condition,taxis (held out),-0.3139,0.1877,3,
+condition,turning,-0.2665,1.1524,3,
+condition,position,2.2198,0.3457,3,
+condition,open loop,-0.1646,0.3067,3,
+condition,rotation,1.8819,0.5648,3,
+condition,dark,-0.2927,0.1415,3,
+decile of std,1,3.9718,0.2190,3,7172.0000
+decile of std,2,1.5535,0.0885,3,7172.0000
+decile of std,3,1.0227,0.0821,3,7173.0000
+decile of std,4,0.7911,0.0708,3,7171.0000
+decile of std,5,0.6252,0.0509,3,7172.0000
+decile of std,6,0.5942,0.0423,3,7173.0000
+decile of std,7,0.5556,0.0678,3,7172.0000
+decile of std,8,0.5404,0.0831,3,7171.0000
+decile of std,9,0.5303,0.1391,3,7172.0000
+decile of std,10,0.2627,0.2426,3,7173.0000
+decile of stim_locking,1,0.4503,0.1495,3,7172.0000
+decile of stim_locking,2,0.4385,0.1805,3,7172.0000
+decile of stim_locking,3,0.4449,0.2203,3,7173.0000
+decile of stim_locking,4,0.3866,0.1585,3,7171.0000
+decile of stim_locking,5,0.4638,0.0720,3,7172.0000
+decile of stim_locking,6,0.5503,0.0480,3,7173.0000
+decile of stim_locking,7,0.6744,0.1142,3,7172.0000
+decile of stim_locking,8,0.8383,0.1337,3,7171.0000
+decile of stim_locking,9,1.0319,0.1723,3,7172.0000
+decile of stim_locking,10,1.3921,0.4769,3,7173.0000
+decile of tau,1,0.1878,0.1032,3,7172.0000
+decile of tau,2,0.5030,0.1555,3,7172.0000
+decile of tau,3,0.6933,0.1382,3,7173.0000
+decile of tau,4,0.7923,0.1184,3,7171.0000
+decile of tau,5,0.7969,0.0906,3,7172.0000
+decile of tau,6,0.7885,0.1012,3,7173.0000
+decile of tau,7,0.7605,0.1202,3,7171.0000
+decile of tau,8,0.7297,0.1678,3,7172.0000
+decile of tau,9,0.7833,0.2206,3,7172.0000
+decile of tau,10,0.8384,0.3959,3,7173.0000
+baseline error,worst 5%,0.1137,0.2084,3,3587.0000
+baseline error,rest,0.7865,0.0924,3,68134.0000
+baseline error (C=256),worst 5%,0.0027,0.1716,3,3587.0000
+baseline error (C=256),rest,0.8139,0.0974,3,68134.0000

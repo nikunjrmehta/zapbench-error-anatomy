@@ -1,0 +1,7 @@
+a,b,jaccard
+Linear C=4,TSMixer C=4,0.9197
+Linear C=4,TSMixer C=4 + ALL,0.8909
+Linear C=4,TSMixer C=256,0.6220
+TSMixer C=4,TSMixer C=4 + ALL,0.9192
+TSMixer C=256,TSMixer C=4,0.6121
+TSMixer C=256,TSMixer C=4 + ALL,0.6420
