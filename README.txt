@@ -51,10 +51,5 @@ Attribution
 Use of AI tools
   Claude (Anthropic) was used to assist with writing and running the analysis code and generating figures and tables. The author reviewed the outputs and takes full responsibility for the content.
 
-License 2.0. See https://github.com/google-research/zapbench and https://github.com/google-research/google-research/tree/master/tide.
-
-Use of AI tools
-  Claude models (Anthropic), used through the Claude Science app, were used to write and run the analysis code, produce figures and tables, search the literature, and draft the manuscript text. The author set the scope of the study, ran the GPU training jobs, reviewed the analyses, outputs and text, and takes full responsibility for the content of this work.
-
 License
   No license has been chosen yet. Until one is added, all rights are reserved by the author, except for the Apache-2.0 code of Google Research noted under Attribution.
