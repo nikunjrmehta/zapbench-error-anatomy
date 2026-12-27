@@ -9,7 +9,7 @@ The study re-implements the trace baselines of ZAPBench (Linear, TSMixer, TiDE) 
 
 Data (not in this repository)
   ZAPBench traces, stimulus features and reference results: https://github.com/google-research/zapbench (data bucket: zapbench-release). Scripts 01 and 01b download them into data/raw (about 4.4 GB). Set ZB_DATA_DIR to move data/raw elsewhere.
-  Per-run outputs (results/runs/*.npz, 50 files, about 3.5 GB; per-neuron test MAE for every run): [Zenodo DOI to be added]. Place them in results/runs/ to rerun scripts 05 to 07, 12 and 17 without retraining.
+  Per-run outputs (results/runs/*.npz, 50 files, about 3.5 GB; per-neuron test MAE for every run). They are not included here; script 04 regenerates them, and scripts 05 to 07, 12 and 17 read them from results/runs/.
   Residual files of the failure tests (large .npz files) and model checkpoints are not included; scripts 04 and 13 regenerate them.
 
 Layout
